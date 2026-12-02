@@ -1,0 +1,1 @@
+LƯU Ý CHUNG: File PDF gốc (Cục CSGT 2025) chỉ nêu tổng số 60 câu điểm liệt trong Lời nói đầu và không đánh dấu cụ thể câu nào là câu điểm liệt trong nội dung 600 câu, nên trường isCritical tạm thời đặt là false cho toàn bộ các câu.

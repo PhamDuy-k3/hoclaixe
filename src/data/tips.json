@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 2,
+    "tip": "Khái niệm \"Làn đường\" chọn ý có cụm \"đủ chiều rộng cho xe chạy an toàn\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 3,
+    "tip": "Khổ giới hạn = giới hạn cả \"chiều rộng, chiều cao\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 4,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 5,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 6,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 7,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 8,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 9,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 10,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 11,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 12,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 13,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 14,
+    "tip": "Dừng xe = đứng yên TẠM THỜI; Đỗ xe = đứng yên KHÔNG giới hạn thời gian.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 15,
+    "tip": "Đỗ xe = đứng yên KHÔNG giới hạn thời gian (Dừng tạm thời, Đỗ không hạn).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 16,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 17,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 18,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 19,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 20,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 21,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 22,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 23,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 24,
+    "tip": "Đã lái xe là \"Bị nghiêm cấm\" nồng độ cồn (0%).",
+    "tipType": "keyword"
+  },
+  {
+    "id": 25,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 26,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 27,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 28,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 29,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 30,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 31,
+    "tip": "Hành vi vi phạm/nguy hiểm -> chọn ngay \"Bị nghiêm cấm\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 32,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 33,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 34,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 35,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 36,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 37,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 38,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 39,
+    "tip": "Cố định vs Tạm thời -> luôn theo \"Biển báo hiệu tạm thời\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 40,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 41,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 42,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 43,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 44,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 45,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 46,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 47,
+    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 48,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 49,
+    "tip": "Được dùng còi ban ngày: từ 05 giờ đến 22 giờ (22h–5h cấm còi khu dân cư).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 50,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 51,
+    "tip": "Trong khu đông dân cư / hầm đường bộ / gặp xe ngược chiều -> luôn dùng \"đèn chiếu gần (đèn cốt)\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 52,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 53,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 54,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 55,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 56,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 57,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 58,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 59,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 60,
+    "tip": "Khoảng cách bánh xe cách lề/vỉa hè không quá 0,25 mét.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 61,
+    "tip": "Dừng đỗ cách xe ngược chiều trên phố hẹp tối thiểu 20 mét.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 62,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 63,
+    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 64,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 65,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 66,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 67,
+    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 68,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 69,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 70,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 71,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 72,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 73,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 74,
+    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 75,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 76,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 77,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 78,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 79,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 80,
+    "tip": "Ban đêm (22h–5h) trong đô thị xin vượt: \"Chỉ được báo hiệu bằng đèn\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 81,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 82,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 83,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 84,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 85,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 86,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 87,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 88,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 89,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 90,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 91,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 92,
+    "tip": "CÓ vòng xuyến: nhường xe đi từ bên TRÁI. (Không vòng xuyến nhường phải).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 93,
+    "tip": "KHÔNG vòng xuyến: nhường bên PHẢI. CÓ vòng xuyến: nhường bên TRÁI.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 94,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 95,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 96,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 97,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 98,
+    "tip": "Cầu hẹp, đường cong tầm nhìn hạn chế, xe ưu tiên phát tín hiệu -> \"Không được vượt\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 99,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 100,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 101,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 102,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 103,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 104,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 105,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 106,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 107,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 108,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 109,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 110,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 111,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 112,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 113,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 114,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 115,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 116,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 117,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 118,
+    "tip": "C1: tải trên 3.500 đến 7.500 kg; C: tải trên 7.500 kg.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 119,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 120,
+    "tip": "Hạng D: trên 29 chỗ & giường nằm, đủ 27 tuổi.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 121,
+    "tip": "Tuổi tối đa lái xe trên 29 chỗ: Nam 57, Nữ 55.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 122,
+    "tip": "D1: 8–16 chỗ; D2: 16–29 chỗ (tuổi 24); D: trên 29 chỗ (tuổi 27).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 123,
+    "tip": "Từ 16 đến dưới 18 tuổi chỉ được lái \"Xe gắn máy\" (dưới 50cc).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 124,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 125,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 126,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 127,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 128,
+    "tip": "C1: tải trên 3.500 đến 7.500 kg; C: tải trên 7.500 kg.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 129,
+    "tip": "C1: 3,5–7,5 tấn; C: trên 7,5 tấn.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 130,
+    "tip": "D1: 8–16 chỗ; D2: 16–29 chỗ; D: trên 29 chỗ & giường nằm.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 131,
+    "tip": "D1: 8–16 chỗ; D2: 16–29 chỗ (tuổi 24); D: trên 29 chỗ (tuổi 27).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 132,
+    "tip": "Hạng D: trên 29 chỗ & giường nằm, đủ 27 tuổi.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 133,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 134,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 135,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 136,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 137,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 138,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 139,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 140,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 141,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 142,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 143,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 144,
+    "tip": "Xe gắn máy, xe máy chuyên dùng tối đa 40 km/h.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 145,
+    "tip": "Trong KDC: Đường đôi/2 làn+ = 60 km/h; Đường 2 chiều/1 làn = 50 km/h.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 146,
+    "tip": "Trong KDC: Đường 2 chiều/1 làn = 50 km/h; Đường đôi/2 làn+ = 60 km/h.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 147,
+    "tip": "Trong KDC: Đường 2 chiều/1 làn = 50 km/h; Đường đôi/2 làn+ = 60 km/h.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 148,
+    "tip": "Trong KDC: Đường đôi/2 làn+ = 60 km/h; Đường 2 chiều/1 làn = 50 km/h.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 149,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 150,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 151,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 152,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 153,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 154,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 155,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 156,
+    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 157,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 158,
+    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 159,
+    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 160,
+    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 161,
+    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 162,
+    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 163,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 164,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 165,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 166,
+    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 167,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 168,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 169,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 170,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 171,
+    "tip": "Lái xe liên tục không quá 4 giờ.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 172,
+    "tip": "Làm việc trong 1 ngày không quá 10 giờ.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 173,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 174,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 175,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 176,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 177,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 178,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 179,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 180,
+    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tipType": "pattern"
+  },
+  {
+    "id": 181,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 182,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 183,
+    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 184,
+    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 185,
+    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 186,
+    "tip": "Qua vũng nước có xe mô tô bên cạnh: giảm tốc độ cho xe chạy chậm.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 187,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 188,
+    "tip": "Máu phun thành tia (động mạch) -> cầm máu KHÔNG trực tiếp (chặn động mạch).",
+    "tipType": "keyword"
+  },
+  {
+    "id": 189,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 190,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 191,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 192,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 193,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 194,
+    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 195,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 196,
+    "tip": "Ngừng thở: đặt nằm ngửa, khai thông đường thở rồi mới hô hấp nhân tạo.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 197,
+    "tip": "Bỏ trốn hoặc cố ý không cứu giúp người bị tai nạn -> \"Bị nghiêm cấm\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 198,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 199,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 200,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 201,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 202,
+    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 203,
+    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 204,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 205,
+    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 206,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 207,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 208,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 209,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 210,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 211,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 212,
+    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 213,
+    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 214,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 215,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 216,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 217,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 218,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 219,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 220,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 221,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 222,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 223,
+    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 224,
+    "tip": "Qua đường ngập nước: ước lượng độ ngập, về số thấp, giữ đều ga.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 225,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 226,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 227,
+    "tip": "Chữ BRAKE + dấu (!) đỏ = Đang sử dụng phanh đỗ.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 228,
+    "tip": "Hình bình dầu nhỏ giọt = Áp suất dầu ở mức thấp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 229,
+    "tip": "Hình ô tô mở cửa = Cửa xe đóng chưa chặt.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 230,
+    "tip": "Hình người thắt dây chéo = Chưa cài dây đai an toàn.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 231,
+    "tip": "Hình trụ bơm xăng = Sắp hết nhiên liệu.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 232,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 233,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 234,
+    "tip": "Mở cửa xe xuống: quan sát trước-sau-bên mở, mở HÉ cửa trước rồi mới mở đủ xuống.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 235,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 236,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 237,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 238,
+    "tip": "Động cơ đang nổ, chỉnh ghế lái phải để cần số ở N, P hoặc số 0.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 239,
+    "tip": "Xe số tự động: KHÔNG dùng chân trái; chỉ dùng chân phải điều khiển ga và phanh.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 240,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 241,
+    "tip": "Gặp đèn pha chói mắt: giảm tốc, giữ vững tay lái, nhìn chếch sang lề bên PHẢI.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 242,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 243,
+    "tip": "Đường nhiều ổ gà: giảm tốc độ, về số thấp, giữ đều ga.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 244,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 245,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 246,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 247,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 248,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 249,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 250,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 251,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 252,
+    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 253,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 254,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 255,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 256,
+    "tip": "Mở cửa xe xuống: quan sát trước-sau-bên mở, mở HÉ cửa trước rồi mới mở đủ xuống.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 257,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 258,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 259,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 260,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 261,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 262,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 263,
+    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 264,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 265,
+    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 266,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 267,
+    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 268,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 269,
+    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 270,
+    "tip": "Hệ thống lái: dùng để \"thay đổi hướng chuyển động\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 271,
+    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 272,
+    "tip": "Động cơ Diesel KHÔNG dùng tia lửa điện (chỉ loại đáp án có \"không có tia lửa điện\").",
+    "tipType": "keyword"
+  },
+  {
+    "id": 273,
+    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 274,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 275,
+    "tip": "Động cơ 4 kỳ: pít tông thực hiện 4 hành trình, 1 lần sinh công.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 276,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 277,
+    "tip": "Niên hạn: Xe tải = 25 năm; Xe chở người >8 chỗ = 20 năm.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 278,
+    "tip": "Niên hạn: Xe chở người >8 chỗ = 20 năm; Xe tải = 25 năm.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 279,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 280,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 281,
+    "tip": "Ly hợp (côn): truyền hoặc ngắt truyền động từ động cơ đến hộp số.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 282,
+    "tip": "Hộp số: truyền/thay đổi mô men và giúp xe \"chuyển động lùi\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 283,
+    "tip": "Hệ thống lái: dùng để \"thay đổi hướng chuyển động\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 284,
+    "tip": "Hệ thống phanh: dùng để \"giảm tốc độ, dừng chuyển động\".",
+    "tipType": "keyword"
+  },
+  {
+    "id": 285,
+    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 286,
+    "tip": "Hình nhiệt kế trên sóng nước = Nhiệt độ nước làm mát quá ngưỡng.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 287,
+    "tip": "Hình khối động cơ màu vàng = Cần kiểm tra động cơ (Check Engine).",
+    "tipType": "pattern"
+  },
+  {
+    "id": 288,
+    "tip": "Hình mặt cắt lốp có dấu (!) = Áp suất lốp không đủ.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 289,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 290,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 291,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 292,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 293,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 294,
+    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 295,
+    "tip": "Hình vô lăng + dấu (!) = Hệ thống lái gặp sự cố.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 296,
+    "tip": "Con đội chữ X = Dùng để kích (nâng) xe ô tô.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 297,
+    "tip": "Búa thoát hiểm màu đỏ = Phá cửa kính khẩn cấp.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 298,
+    "tip": "Bình cứu hỏa = Chữa cháy khi hỏa hoạn.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 299,
+    "tip": "Tam giác đôi màu đỏ = Đèn cảnh báo nguy hiểm.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 300,
+    "tip": "",
+    "tipType": "keyword"
+  },
+  {
+    "id": 301,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 302,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 303,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 304,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 305,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 306,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 307,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 308,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 309,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 310,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 311,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 312,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 313,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 314,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 315,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 316,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 317,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 318,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 319,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 320,
+    "tip": "Quy tắc 2025: Biển cấm rẽ trái KHÔNG cấm quay đầu; Biển cấm quay đầu KHÔNG cấm rẽ trái.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 321,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 322,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 323,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 324,
+    "tip": "Quy tắc 2025: Biển cấm rẽ trái KHÔNG cấm quay đầu; Biển cấm quay đầu KHÔNG cấm rẽ trái.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 325,
+    "tip": "Nền đỏ gạch ngang trắng = Cấm đi ngược chiều; Tròn trắng viền đỏ = Đường cấm.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 326,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 327,
+    "tip": "Cấm đỗ ngày lẻ = 1 gạch trắng (I); Cấm đỗ ngày chẵn = 2 gạch trắng (II). Cấm đỗ cả ngày cũng cấm luôn chẵn/lẻ.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 328,
+    "tip": "1 gạch trắng = cấm ngày lẻ; 2 gạch trắng = cấm ngày chẵn.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 329,
+    "tip": "Biển STOP: mọi xe kể cả xe ưu tiên đều PHẢI dừng lại.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 330,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 331,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 332,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 333,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 334,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 335,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 336,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 337,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 338,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 339,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 340,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 341,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 342,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 343,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 344,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 345,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 346,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 347,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 348,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 349,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 350,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 351,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 352,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 353,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 354,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 355,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 356,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 357,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 358,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 359,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 360,
+    "tip": "Biển nền đen chữ \"ĐÊM 70\" kèm giờ 22:00-5:00 = Tốc độ tối đa ban đêm.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 361,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 362,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 363,
+    "tip": "Biển chữ nhật nền xanh lá gạch chéo đỏ = Kết thúc đường cao tốc.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 364,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 365,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 366,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 367,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 368,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 369,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 370,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 371,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 372,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 373,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 374,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 375,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 376,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 377,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 378,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 379,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 380,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 381,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 382,
+    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 383,
+    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 384,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 385,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 386,
+    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 387,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 388,
+    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 389,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 390,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 391,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 392,
+    "tip": "Đảo phân cách ở TRÊN = Bắt đầu đường đôi; Đảo ở DƯỚI = Kết thúc đường đôi.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 393,
+    "tip": "Đảo phân cách ở TRÊN = Bắt đầu đường đôi; Đảo ở DƯỚI = Kết thúc đường đôi.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 394,
+    "tip": "Đảo phân cách ở TRÊN = Bắt đầu đường đôi; Đảo ở DƯỚI = Kết thúc đường đôi.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 395,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 396,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 397,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 398,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 399,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 400,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 401,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 402,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 403,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 404,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 405,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 406,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 407,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 408,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 409,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 410,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 411,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 412,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 413,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 414,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 415,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 416,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 417,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 418,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 419,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 420,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 421,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 422,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 423,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 424,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 425,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 426,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 427,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 428,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 429,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 430,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 431,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 432,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 433,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 434,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 435,
+    "tip": "Nền trắng viền xanh gạch đen: gạch số = hết tối đa; gạch trơn = hết mọi lệnh cấm. Nền xanh gạch đỏ = hết tối thiểu.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 436,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 437,
+    "tip": "Nền trắng viền xanh gạch đen: gạch số = hết tối đa; gạch trơn = hết mọi lệnh cấm. Nền xanh gạch đỏ = hết tối thiểu.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 438,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 439,
+    "tip": "Nền trắng viền xanh gạch đen: gạch số = hết tối đa; gạch trơn = hết mọi lệnh cấm. Nền xanh gạch đỏ = hết tối thiểu.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 440,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 441,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 442,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 443,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 444,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 445,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 446,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 447,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 448,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 449,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 450,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 451,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 452,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 453,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 454,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 455,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 456,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 457,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 458,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 459,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 460,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 461,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 462,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 463,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 464,
+    "tip": "Biển chữ nhật nền xanh lá gạch chéo đỏ = Kết thúc đường cao tốc.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 465,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 466,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 467,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 468,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 469,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 470,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 471,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 472,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 473,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 474,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 475,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 476,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 477,
+    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 478,
+    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 479,
+    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 480,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 481,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 482,
+    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 483,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 484,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 485,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 486,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 487,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 488,
+    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 489,
+    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 490,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 491,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 492,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 493,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 494,
+    "tip": "Thứ tự xe ưu tiên: Xe chữa cháy (Hỏa) > Quân sự > Công an > Cứu thương.",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 495,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 496,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 497,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 498,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 499,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 500,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 501,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 502,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 503,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 504,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 505,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 506,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 507,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 508,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 509,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 510,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 511,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 512,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 513,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 514,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 515,
+    "tip": "Ô tô không được kéo theo 2 xe hoặc kéo rơ moóc/xe thô sơ sai quy định.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 516,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 517,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 518,
+    "tip": "Ô tô không được kéo theo 2 xe hoặc kéo rơ moóc/xe thô sơ sai quy định.",
+    "tipType": "keyword"
+  },
+  {
+    "id": 519,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 520,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 521,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 522,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 523,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 524,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 525,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 526,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 527,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 528,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 529,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 530,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 531,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 532,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 533,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 534,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 535,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 536,
+    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 537,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 538,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 539,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 540,
+    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tipType": "memory-rhyme"
+  },
+  {
+    "id": 541,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 542,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 543,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 544,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 545,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 546,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 547,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 548,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 549,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 550,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 551,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 552,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 553,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 554,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 555,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 556,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 557,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 558,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 559,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 560,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 561,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 562,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 563,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 564,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 565,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 566,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 567,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 568,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 569,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 570,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 571,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 572,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 573,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 574,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 575,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 576,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 577,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 578,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 579,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 580,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 581,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 582,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 583,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 584,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 585,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 586,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 587,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 588,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 589,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 590,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 591,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 592,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 593,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 594,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 595,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 596,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 597,
+    "tip": "",
+    "tipType": "pattern"
+  },
+  {
+    "id": 598,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 599,
+    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tipType": "pattern"
+  },
+  {
+    "id": 600,
+    "tip": "",
+    "tipType": "pattern"
+  }
+]
