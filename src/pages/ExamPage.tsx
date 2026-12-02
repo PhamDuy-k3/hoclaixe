@@ -14,7 +14,7 @@ import {
 import QuestionCard from '../components/QuestionCard';
 import { useAppStore } from '../store/useAppStore';
 import type { ExamResult, Question, QuestionTip } from '../types';
-import { arraysEqual, loadQuestions, loadTips } from '../utils/dataLoader';
+import { arraysEqual, loadExplanations, loadQuestions, loadTips } from '../utils/dataLoader';
 import {
   EXAM_DURATION_SECONDS,
   EXAM_PASS_SCORE,
@@ -43,15 +43,17 @@ export default function ExamPage() {
 
   const [questions, setQuestions] = useState<Question[]>([]);
   const [tipsMap, setTipsMap] = useState<Map<number, QuestionTip>>(new Map());
+  const [explanationsMap, setExplanationsMap] = useState<Map<number, string>>(new Map());
   const [loading, setLoading] = useState(true);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
   const [reviewResult, setReviewResult] = useState<ExamResult | null>(null);
   const [reviewFilter, setReviewFilter] = useState<'all' | 'wrong' | 'correct'>('all');
 
   useEffect(() => {
-    Promise.all([loadQuestions(), loadTips()]).then(([qs, tips]) => {
+    Promise.all([loadQuestions(), loadTips(), loadExplanations()]).then(([qs, tips, exps]) => {
       setQuestions(qs);
       setTipsMap(new Map(tips.map((t) => [t.id, t])));
+      setExplanationsMap(new Map(exps.map((e) => [e.id, e.explanation])));
       setLoading(false);
     });
   }, []);
@@ -224,6 +226,7 @@ export default function ExamPage() {
               isBookmarked={bookmarkedIds.includes(q.id)}
               onToggleBookmark={() => toggleBookmark(q.id)}
               tip={tipsMap.get(q.id) || null}
+              explanation={explanationsMap.get(q.id) || null}
               allowTip
             />
           ))}

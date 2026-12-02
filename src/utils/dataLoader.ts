@@ -1,7 +1,8 @@
-import type { Question, QuestionTip } from '../types';
+import type { Question, QuestionExplanation, QuestionTip } from '../types';
 
 let questionsCache: Question[] | null = null;
 let tipsCache: QuestionTip[] | null = null;
+let explanationsCache: QuestionExplanation[] | null = null;
 
 export async function loadQuestions(): Promise<Question[]> {
   if (questionsCache) return questionsCache;
@@ -15,6 +16,13 @@ export async function loadTips(): Promise<QuestionTip[]> {
   const mod = await import('../data/tips.json');
   tipsCache = mod.default as QuestionTip[];
   return tipsCache;
+}
+
+export async function loadExplanations(): Promise<QuestionExplanation[]> {
+  if (explanationsCache) return explanationsCache;
+  const mod = await import('../data/explanations.json');
+  explanationsCache = mod.default as QuestionExplanation[];
+  return explanationsCache;
 }
 
 export function getImageUrl(imagePath: string | null): string | null {

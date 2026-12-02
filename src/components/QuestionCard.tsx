@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { AlertTriangle, Bookmark, CheckCircle2, Flag, Lightbulb, Maximize2, X, XCircle } from 'lucide-react';
 import type { Question, QuestionTip } from '../types';
-import { getImageUrl } from '../utils/dataLoader';
+import { arraysEqual, getImageUrl } from '../utils/dataLoader';
 
 interface QuestionCardProps {
   question: Question;
@@ -13,6 +13,7 @@ interface QuestionCardProps {
   isBookmarked?: boolean;
   onToggleBookmark?: () => void;
   tip?: QuestionTip | null;
+  explanation?: string | null;
   allowTip?: boolean;
   displayIndex?: number;
 }
@@ -27,12 +28,14 @@ export default function QuestionCard({
   isBookmarked = false,
   onToggleBookmark,
   tip,
+  explanation,
   allowTip = true,
   displayIndex,
 }: QuestionCardProps) {
   const [showTip, setShowTip] = useState(false);
   const [zoomImg, setZoomImg] = useState(false);
   const imgUrl = getImageUrl(question.image);
+  const isWrongSelection = showResult && selectedAnswers.length > 0 && !arraysEqual(selectedAnswers, question.answer);
 
   return (
     <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-sm p-4 sm:p-6 space-y-4">
@@ -200,6 +203,31 @@ export default function QuestionCard({
           );
         })}
       </div>
+
+      {/* Answer Explanation */}
+      {showResult && explanation && (
+        <div
+          className={`p-4 rounded-2xl border space-y-1.5 ${
+            isWrongSelection
+              ? 'bg-rose-50/90 dark:bg-rose-950/35 border-rose-200 dark:border-rose-800/70 text-rose-950 dark:text-rose-100'
+              : 'bg-emerald-50/90 dark:bg-emerald-950/35 border-emerald-200 dark:border-emerald-800/70 text-emerald-950 dark:text-emerald-100'
+          }`}
+        >
+          <p
+            className={`text-xs font-extrabold uppercase tracking-wide flex items-center gap-1.5 ${
+              isWrongSelection ? 'text-rose-700 dark:text-rose-300' : 'text-emerald-700 dark:text-emerald-300'
+            }`}
+          >
+            <span
+              className={`w-1 h-3.5 rounded-full inline-block ${
+                isWrongSelection ? 'bg-rose-500' : 'bg-emerald-500'
+              }`}
+            />
+            {isWrongSelection ? 'Giải thích vì sao sai & đáp án đúng' : 'Giải thích đáp án'}
+          </p>
+          <p className="text-xs sm:text-sm leading-relaxed font-medium">{explanation}</p>
+        </div>
+      )}
 
       {/* Tip toggle */}
       {allowTip && tip && tip.tip && (

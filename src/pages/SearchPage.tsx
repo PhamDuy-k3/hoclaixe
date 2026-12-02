@@ -3,7 +3,7 @@ import { Search } from 'lucide-react';
 import QuestionCard from '../components/QuestionCard';
 import { useAppStore } from '../store/useAppStore';
 import type { Question, QuestionTip } from '../types';
-import { loadQuestions, loadTips } from '../utils/dataLoader';
+import { loadExplanations, loadQuestions, loadTips } from '../utils/dataLoader';
 
 function normalizeVi(str: string): string {
   return str
@@ -20,13 +20,15 @@ export default function SearchPage() {
   const { bookmarkedIds, toggleBookmark } = useAppStore();
   const [questions, setQuestions] = useState<Question[]>([]);
   const [tipsMap, setTipsMap] = useState<Map<number, QuestionTip>>(new Map());
+  const [explanationsMap, setExplanationsMap] = useState<Map<number, string>>(new Map());
   const [query, setQuery] = useState('');
   const [showAnswers, setShowAnswers] = useState(true);
 
   useEffect(() => {
-    Promise.all([loadQuestions(), loadTips()]).then(([qs, tips]) => {
+    Promise.all([loadQuestions(), loadTips(), loadExplanations()]).then(([qs, tips, exps]) => {
       setQuestions(qs);
       setTipsMap(new Map(tips.map((t) => [t.id, t])));
+      setExplanationsMap(new Map(exps.map((e) => [e.id, e.explanation])));
     });
   }, []);
 
@@ -116,6 +118,7 @@ export default function SearchPage() {
             isBookmarked={bookmarkedIds.includes(q.id)}
             onToggleBookmark={() => toggleBookmark(q.id)}
             tip={tipsMap.get(q.id) || null}
+            explanation={explanationsMap.get(q.id) || null}
             allowTip
           />
         ))}

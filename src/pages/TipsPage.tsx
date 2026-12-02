@@ -14,7 +14,7 @@ import {
 import QuestionCard from '../components/QuestionCard';
 import { useAppStore } from '../store/useAppStore';
 import { CHAPTERS, type Chapter, type Question, type QuestionTip } from '../types';
-import { arraysEqual, getImageUrl, loadQuestions, loadTips } from '../utils/dataLoader';
+import { arraysEqual, getImageUrl, loadExplanations, loadQuestions, loadTips } from '../utils/dataLoader';
 
 type ViewMode = 'list' | 'flashcard' | 'quiz';
 
@@ -37,6 +37,7 @@ export default function TipsPage() {
   const { recordAnswer, bookmarkedIds, toggleBookmark } = useAppStore();
   const [questions, setQuestions] = useState<Question[]>([]);
   const [tipsMap, setTipsMap] = useState<Map<number, QuestionTip>>(new Map());
+  const [explanationsMap, setExplanationsMap] = useState<Map<number, string>>(new Map());
   const [loading, setLoading] = useState(true);
 
   const [viewMode, setViewMode] = useState<ViewMode>('list');
@@ -51,9 +52,10 @@ export default function TipsPage() {
   const [quizRevealed, setQuizRevealed] = useState(false);
 
   useEffect(() => {
-    Promise.all([loadQuestions(), loadTips()]).then(([qs, tips]) => {
+    Promise.all([loadQuestions(), loadTips(), loadExplanations()]).then(([qs, tips, exps]) => {
       setQuestions(qs);
       setTipsMap(new Map(tips.map((t) => [t.id, t])));
+      setExplanationsMap(new Map(exps.map((e) => [e.id, e.explanation])));
       setLoading(false);
     });
   }, []);
@@ -332,6 +334,7 @@ export default function TipsPage() {
             isBookmarked={bookmarkedIds.includes(curQuiz.q.id)}
             onToggleBookmark={() => toggleBookmark(curQuiz.q.id)}
             tip={curQuiz.tip}
+            explanation={explanationsMap.get(curQuiz.q.id) || null}
             allowTip
           />
 

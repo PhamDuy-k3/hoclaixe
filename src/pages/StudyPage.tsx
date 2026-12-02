@@ -14,7 +14,7 @@ import {
 import QuestionCard from '../components/QuestionCard';
 import { useAppStore } from '../store/useAppStore';
 import { CHAPTERS, type Chapter, type Question, type QuestionTip } from '../types';
-import { arraysEqual, loadQuestions, loadTips } from '../utils/dataLoader';
+import { arraysEqual, loadExplanations, loadQuestions, loadTips } from '../utils/dataLoader';
 
 type StudyFilter = 'all' | 'srs' | 'wrong' | 'bookmark' | 'critical' | Chapter;
 
@@ -35,6 +35,7 @@ export default function StudyPage() {
   const { questionStats, bookmarkedIds, recordAnswer, toggleBookmark } = useAppStore();
   const [questions, setQuestions] = useState<Question[]>([]);
   const [tipsMap, setTipsMap] = useState<Map<number, QuestionTip>>(new Map());
+  const [explanationsMap, setExplanationsMap] = useState<Map<number, string>>(new Map());
   const [loading, setLoading] = useState(true);
 
   const [filter, setFilter] = useState<StudyFilter>(initialMode);
@@ -46,9 +47,10 @@ export default function StudyPage() {
   const activeBtnRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
-    Promise.all([loadQuestions(), loadTips()]).then(([qs, tips]) => {
+    Promise.all([loadQuestions(), loadTips(), loadExplanations()]).then(([qs, tips, exps]) => {
       setQuestions(qs);
       setTipsMap(new Map(tips.map((t) => [t.id, t])));
+      setExplanationsMap(new Map(exps.map((e) => [e.id, e.explanation])));
       setLoading(false);
     });
   }, []);
@@ -324,6 +326,7 @@ export default function StudyPage() {
               isBookmarked={bookmarkedIds.includes(curQ.id)}
               onToggleBookmark={() => toggleBookmark(curQ.id)}
               tip={tipsMap.get(curQ.id) || null}
+              explanation={explanationsMap.get(curQ.id) || null}
               allowTip
             />
 

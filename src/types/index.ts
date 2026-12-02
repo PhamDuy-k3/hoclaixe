@@ -33,6 +33,11 @@ export interface QuestionTip {
   tipType: TipType;
 }
 
+export interface QuestionExplanation {
+  id: number;
+  explanation: string;
+}
+
 export interface QuestionStats {
   attempts: number;
   correctCount: number;
