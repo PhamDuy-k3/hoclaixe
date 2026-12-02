@@ -30,7 +30,7 @@ function normalizeVi(str: string): string {
 const TIP_TYPE_LABEL: Record<string, string> = {
   keyword: 'Từ khóa',
   pattern: 'Quy luật',
-  'memory-rhyme': 'Vần / Ghi nhớ nhanh',
+  'memory-rhyme': 'Ghi nhớ nhanh',
 };
 
 export default function TipsPage() {
@@ -43,11 +43,9 @@ export default function TipsPage() {
   const [chapter, setChapter] = useState<'all' | Chapter>('all');
   const [query, setQuery] = useState('');
 
-  // Flashcard state
   const [cardIdx, setCardIdx] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
-  // Quiz state
   const [quizIdx, setQuizIdx] = useState(0);
   const [quizSelected, setQuizSelected] = useState<number[]>([]);
   const [quizRevealed, setQuizRevealed] = useState(false);
@@ -94,17 +92,17 @@ export default function TipsPage() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-xl font-extrabold flex items-center gap-2">
-          <Lightbulb className="w-5 h-5 text-amber-500" />
+        <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight flex items-center gap-2">
+          <Lightbulb className="w-6 h-6 text-amber-500" />
           <span>Học mẹo ghi nhớ</span>
         </h1>
-        <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+        <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
           Tổng hợp {tipItems.length} câu có mẹo/quy luật rõ ràng
         </p>
       </div>
 
       {/* Fixed Disclaimer Banner */}
-      <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/70 flex items-start gap-2.5 text-xs sm:text-sm text-amber-900 dark:text-amber-200">
+      <div className="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/70 flex items-start gap-2.5 text-xs sm:text-sm text-amber-900 dark:text-amber-200">
         <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
         <p className="font-medium">
           Mẹo chỉ hỗ trợ ghi nhớ, không đảm bảo đúng 100%, hãy hiểu luật khi tham gia giao thông.
@@ -112,7 +110,7 @@ export default function TipsPage() {
       </div>
 
       {/* Mode Switcher */}
-      <div className="grid grid-cols-3 gap-2">
+      <div className="grid grid-cols-3 gap-1.5 bg-slate-200/70 dark:bg-slate-800/70 p-1 rounded-2xl">
         {[
           { key: 'list', label: 'Danh sách', icon: List },
           { key: 'flashcard', label: 'Flashcard', icon: Layers },
@@ -122,10 +120,10 @@ export default function TipsPage() {
             key={key}
             type="button"
             onClick={() => setViewMode(key as ViewMode)}
-            className={`py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 border transition-colors ${
+            className={`py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition-all ${
               viewMode === key
-                ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
-                : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
+                ? 'bg-white dark:bg-slate-900 text-amber-600 dark:text-amber-400 shadow-xs'
+                : 'text-slate-600 dark:text-slate-300'
             }`}
           >
             <Icon className="w-4 h-4" />
@@ -143,7 +141,7 @@ export default function TipsPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Tìm mẹo theo từ khóa hoặc số câu..."
-            className="w-full h-11 pl-10 pr-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"
+            className="w-full h-11 pl-10 pr-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>
 
@@ -155,7 +153,7 @@ export default function TipsPage() {
               onClick={() => setChapter(ch as 'all' | Chapter)}
               className={`shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition-colors ${
                 chapter === ch
-                  ? 'bg-blue-600 text-white'
+                  ? 'bg-blue-600 text-white shadow-xs'
                   : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300'
               }`}
             >
@@ -166,45 +164,50 @@ export default function TipsPage() {
       </div>
 
       {tipItems.length === 0 ? (
-        <div className="p-8 text-center rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-500">
+        <div className="p-8 text-center rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-500">
           Không tìm thấy mẹo phù hợp.
         </div>
       ) : viewMode === 'list' ? (
-        <div className="space-y-3">
+        <div className="space-y-3.5">
           {tipItems.slice(0, 80).map(({ q, tip }) => (
             <div
               key={q.id}
-              className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 space-y-2"
+              className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-4 sm:p-5 space-y-3 shadow-xs"
             >
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <span className="px-2 py-0.5 rounded-md text-xs font-bold bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300">
+                  <span className="px-2.5 py-0.5 rounded-lg text-xs font-extrabold bg-blue-600 text-white">
                     Câu {q.id}
                   </span>
-                  <span className="text-xs text-slate-500 dark:text-slate-400">{q.chapter}</span>
+                  <span className="text-xs font-medium text-slate-500 dark:text-slate-400">{q.chapter}</span>
                 </div>
-                <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
                   {TIP_TYPE_LABEL[tip.tipType] || tip.tipType}
                 </span>
               </div>
-              <p className="text-sm font-medium text-slate-800 dark:text-slate-200">{q.question}</p>
+
+              <p className="text-sm sm:text-base font-bold leading-relaxed text-slate-900 dark:text-slate-100">
+                {q.question}
+              </p>
+
               {q.image && (
                 <img
                   src={getImageUrl(q.image) || ''}
                   alt={`Hình minh họa câu ${q.id}`}
                   loading="lazy"
-                  className="max-h-44 w-auto object-contain rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1"
+                  className="max-h-44 w-auto object-contain rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5"
                 />
               )}
+
               <div className="space-y-1.5">
                 {q.options.map((opt, idx) => {
                   const isCorrect = q.answer.includes(idx + 1);
                   return (
                     <div
                       key={idx}
-                      className={`px-3 py-2 rounded-xl text-xs sm:text-sm flex items-center justify-between gap-2 border ${
+                      className={`px-3.5 py-2.5 rounded-xl text-xs sm:text-sm flex items-center justify-between gap-2 border ${
                         isCorrect
-                          ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-700 text-emerald-900 dark:text-emerald-200 font-semibold'
+                          ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-700 text-emerald-950 dark:text-emerald-100 font-semibold'
                           : 'bg-slate-50/70 dark:bg-slate-800/40 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400'
                       }`}
                     >
@@ -216,8 +219,10 @@ export default function TipsPage() {
                   );
                 })}
               </div>
-              <div className="p-3 rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/50 text-sm text-amber-950 dark:text-amber-200 font-semibold">
-                Mẹo: {tip.tip}
+
+              <div className="p-3.5 rounded-2xl bg-amber-50/90 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/60 text-xs sm:text-sm text-amber-950 dark:text-amber-100 font-semibold flex items-start gap-2">
+                <Lightbulb className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+                <span>{tip.tip}</span>
               </div>
             </div>
           ))}
@@ -236,13 +241,13 @@ export default function TipsPage() {
           <button
             type="button"
             onClick={() => setFlipped((f) => !f)}
-            className="w-full min-h-[280px] text-left bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col justify-between gap-4 active:scale-[0.99] transition-transform"
+            className="w-full min-h-[300px] text-left bg-white dark:bg-slate-900 rounded-3xl border-2 border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col justify-between gap-4 active:scale-[0.99] transition-transform"
           >
             <div className="flex items-center justify-between">
-              <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300">
+              <span className="px-2.5 py-1 rounded-xl text-xs font-extrabold bg-blue-600 text-white">
                 Câu {curCard.q.id} • {curCard.q.chapter}
               </span>
-              <span className="text-xs text-slate-400 flex items-center gap-1">
+              <span className="text-xs font-medium text-slate-400 flex items-center gap-1">
                 <RotateCw className="w-3.5 h-3.5" /> {flipped ? 'Mặt sau' : 'Mặt trước'}
               </span>
             </div>
@@ -255,19 +260,19 @@ export default function TipsPage() {
                     src={getImageUrl(curCard.q.image) || ''}
                     alt={`Hình câu ${curCard.q.id}`}
                     loading="lazy"
-                    className="max-h-44 mx-auto rounded-lg bg-white p-1"
+                    className="max-h-44 mx-auto rounded-xl bg-white p-1 border border-slate-200"
                   />
                 )}
               </div>
             ) : (
               <div className="space-y-3 my-auto">
-                <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-amber-950 dark:text-amber-200">
+                <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-amber-950 dark:text-amber-100">
                   <p className="text-xs font-bold uppercase tracking-wide text-amber-600 dark:text-amber-400 mb-1">
                     Mẹo ghi nhớ
                   </p>
-                  <p className="text-base font-bold">{curCard.tip.tip}</p>
+                  <p className="text-base font-bold leading-relaxed">{curCard.tip.tip}</p>
                 </div>
-                <div className="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200">
+                <div className="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-950 dark:text-emerald-100">
                   <p className="text-xs font-bold uppercase tracking-wide text-emerald-600 dark:text-emerald-400 mb-1">
                     Đáp án đúng
                   </p>
@@ -291,7 +296,7 @@ export default function TipsPage() {
                 setCardIdx((i) => i - 1);
                 setFlipped(false);
               }}
-              className="flex-1 h-12 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-semibold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
+              className="flex-1 h-12 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
             >
               <ChevronLeft className="w-5 h-5" /> Thẻ trước
             </button>
@@ -302,7 +307,7 @@ export default function TipsPage() {
                 setCardIdx((i) => i + 1);
                 setFlipped(false);
               }}
-              className="flex-1 h-12 rounded-xl bg-blue-600 text-white font-semibold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
+              className="flex-1 h-12 rounded-2xl bg-blue-600 text-white font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
             >
               Thẻ tiếp <ChevronRight className="w-5 h-5" />
             </button>
@@ -310,7 +315,7 @@ export default function TipsPage() {
         </div>
       ) : viewMode === 'quiz' && curQuiz ? (
         <div className="space-y-4">
-          <div className="text-xs font-semibold text-slate-500 px-1">
+          <div className="text-xs font-bold text-slate-500 px-1">
             Câu kiểm tra {quizIdx + 1} / {tipItems.length}
           </div>
 
@@ -339,7 +344,7 @@ export default function TipsPage() {
                 setQuizSelected([]);
                 setQuizRevealed(false);
               }}
-              className="flex-1 h-12 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-semibold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
+              className="flex-1 h-12 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
             >
               <ChevronLeft className="w-5 h-5" /> Câu trước
             </button>
@@ -351,7 +356,7 @@ export default function TipsPage() {
                 setQuizSelected([]);
                 setQuizRevealed(false);
               }}
-              className="flex-1 h-12 rounded-xl bg-blue-600 text-white font-semibold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
+              className="flex-1 h-12 rounded-2xl bg-blue-600 text-white font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40"
             >
               Câu tiếp <ChevronRight className="w-5 h-5" />
             </button>
