@@ -1,10 +1,11 @@
 import { useEffect } from 'react';
-import { NavLink, Outlet } from 'react-router-dom';
-import { BookOpen, ClipboardCheck, Home, Lightbulb, Moon, Search, Settings, Sun } from 'lucide-react';
+import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import { AlertTriangle, BookOpen, ClipboardCheck, Home, Lightbulb, Moon, Search, Settings, Sun } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
 
 export default function Layout() {
   const { theme, setTheme } = useAppStore();
+  const location = useLocation();
 
   useEffect(() => {
     const root = document.documentElement;
@@ -34,9 +35,13 @@ export default function Layout() {
     { to: '/', label: 'Trang chủ', icon: Home },
     { to: '/thi-thu', label: 'Thi thử', icon: ClipboardCheck },
     { to: '/on-tap', label: 'Ôn tập', icon: BookOpen },
+    { to: '/on-tap?mode=critical', label: 'Câu liệt', icon: AlertTriangle },
     { to: '/hoc-meo', label: 'Học mẹo', icon: Lightbulb },
     { to: '/tim-kiem', label: 'Tìm kiếm', icon: Search },
   ];
+
+  const isCriticalActive =
+    location.pathname === '/on-tap' && new URLSearchParams(location.search).get('mode') === 'critical';
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
@@ -86,24 +91,34 @@ export default function Layout() {
 
       {/* Bottom Mobile-First Navigation */}
       <nav className="fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-t border-slate-200 dark:border-slate-800 pb-safe">
-        <div className="max-w-4xl mx-auto grid grid-cols-5 h-16">
-          {navItems.map(({ to, label, icon: Icon }) => (
-            <NavLink
-              key={to}
-              to={to}
-              end={to === '/'}
-              className={({ isActive }) =>
-                `flex flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors ${
+        <div className="max-w-4xl mx-auto grid grid-cols-6 h-16">
+          {navItems.map(({ to, label, icon: Icon }) => {
+            const isActive =
+              to === '/on-tap?mode=critical'
+                ? isCriticalActive
+                : to === '/on-tap'
+                  ? location.pathname === '/on-tap' && !isCriticalActive
+                  : to === '/'
+                    ? location.pathname === '/'
+                    : location.pathname.startsWith(to);
+
+            return (
+              <NavLink
+                key={to}
+                to={to}
+                className={`flex flex-col items-center justify-center gap-1 text-[10px] sm:text-[11px] font-medium transition-colors ${
                   isActive
-                    ? 'text-blue-600 dark:text-blue-400'
+                    ? to === '/on-tap?mode=critical'
+                      ? 'text-orange-600 dark:text-orange-400'
+                      : 'text-blue-600 dark:text-blue-400'
                     : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
-                }`
-              }
-            >
-              <Icon className="w-5 h-5" />
-              <span>{label}</span>
-            </NavLink>
-          ))}
+                }`}
+              >
+                <Icon className="w-5 h-5" />
+                <span>{label}</span>
+              </NavLink>
+            );
+          })}
         </div>
       </nav>
     </div>

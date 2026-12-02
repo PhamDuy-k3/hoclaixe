@@ -279,7 +279,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 20,
@@ -294,7 +294,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 21,
@@ -309,7 +309,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 22,
@@ -323,7 +323,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 23,
@@ -338,7 +338,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 24,
@@ -353,7 +353,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 25,
@@ -368,7 +368,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 26,
@@ -383,7 +383,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 27,
@@ -399,7 +399,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 28,
@@ -414,7 +414,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 29,
@@ -443,7 +443,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 31,
@@ -473,7 +473,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 33,
@@ -503,7 +503,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 35,
@@ -519,7 +519,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 36,
@@ -700,7 +700,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 48,
@@ -715,7 +715,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 49,
@@ -774,7 +774,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 53,
@@ -789,7 +789,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 54,
@@ -819,7 +819,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 56,
@@ -866,7 +866,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 59,
@@ -944,7 +944,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 64,
@@ -958,7 +958,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 65,
@@ -974,7 +974,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 66,
@@ -990,7 +990,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 67,
@@ -1006,7 +1006,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 68,
@@ -1021,7 +1021,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 69,
@@ -1052,7 +1052,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 71,
@@ -1067,7 +1067,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 72,
@@ -1082,7 +1082,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 73,
@@ -1098,7 +1098,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 74,
@@ -1113,7 +1113,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 75,
@@ -1279,7 +1279,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 86,
@@ -1294,7 +1294,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 87,
@@ -1309,7 +1309,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 88,
@@ -1325,7 +1325,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 89,
@@ -1340,7 +1340,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 90,
@@ -1355,7 +1355,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 91,
@@ -1370,7 +1370,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 92,
@@ -1385,7 +1385,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 93,
@@ -1400,7 +1400,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 94,
@@ -1461,7 +1461,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 98,
@@ -1477,7 +1477,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 99,
@@ -1538,7 +1538,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 103,
@@ -1764,7 +1764,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 118,
@@ -2464,7 +2464,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 164,
@@ -2495,7 +2495,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 166,
@@ -2524,7 +2524,7 @@
     ],
     "image": null,
     "chapter": "Khái niệm và quy tắc",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 168,
@@ -2976,7 +2976,7 @@
     ],
     "image": null,
     "chapter": "Văn hóa & đạo đức",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 198,
@@ -2992,7 +2992,7 @@
     ],
     "image": null,
     "chapter": "Văn hóa & đạo đức",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 199,
@@ -3115,7 +3115,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 207,
@@ -3245,7 +3245,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 216,
@@ -3407,7 +3407,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 227,
@@ -3531,7 +3531,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 235,
@@ -3696,7 +3696,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 246,
@@ -3711,7 +3711,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 247,
@@ -3800,7 +3800,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 253,
@@ -3815,7 +3815,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 254,
@@ -3830,7 +3830,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 255,
@@ -3845,7 +3845,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 256,
@@ -3923,7 +3923,7 @@
     ],
     "image": null,
     "chapter": "Kỹ thuật lái xe",
-    "isCritical": false
+    "isCritical": true
   },
   {
     "id": 261,
