@@ -1,10 +1,12 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import {
   AlertTriangle,
   Bookmark,
   ChevronLeft,
   ChevronRight,
+  Eye,
+  EyeOff,
   RotateCcw,
   Sparkles,
   XCircle,
@@ -16,6 +18,16 @@ import { arraysEqual, loadQuestions, loadTips } from '../utils/dataLoader';
 
 type StudyFilter = 'all' | 'srs' | 'wrong' | 'bookmark' | 'critical' | Chapter;
 
+const POS_STORAGE_KEY = 'gplx-study-pos-v1';
+
+function loadSavedPositions(): Record<string, number> {
+  try {
+    return JSON.parse(localStorage.getItem(POS_STORAGE_KEY) || '{}');
+  } catch {
+    return {};
+  }
+}
+
 export default function StudyPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const initialMode = (searchParams.get('mode') as StudyFilter) || 'all';
@@ -26,9 +38,12 @@ export default function StudyPage() {
   const [loading, setLoading] = useState(true);
 
   const [filter, setFilter] = useState<StudyFilter>(initialMode);
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const [currentIndex, setCurrentIndex] = useState(() => loadSavedPositions()[initialMode] || 0);
   const [selectedMap, setSelectedMap] = useState<Record<number, number[]>>({});
   const [revealedMap, setRevealedMap] = useState<Record<number, boolean>>({});
+  const [alwaysShowAnswer, setAlwaysShowAnswer] = useState(false);
+  const [jumpInput, setJumpInput] = useState('');
+  const activeBtnRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
     Promise.all([loadQuestions(), loadTips()]).then(([qs, tips]) => {
@@ -42,7 +57,8 @@ export default function StudyPage() {
     const m = (searchParams.get('mode') as StudyFilter | null) || 'all';
     if (m !== filter) {
       setFilter(m);
-      setCurrentIndex(0);
+      const saved = loadSavedPositions()[m] || 0;
+      setCurrentIndex(saved);
     }
   }, [searchParams]);
 
@@ -70,11 +86,32 @@ export default function StudyPage() {
     return questions.filter((q) => q.chapter === filter);
   }, [questions, filter, bookmarkedIds, questionStats]);
 
+  // Clamp currentIndex if list shrinks
+  useEffect(() => {
+    if (filteredQuestions.length > 0 && currentIndex >= filteredQuestions.length) {
+      setCurrentIndex(0);
+    }
+  }, [filteredQuestions.length, currentIndex]);
+
+  // Save current position per filter
+  useEffect(() => {
+    if (filteredQuestions.length === 0) return;
+    const saved = loadSavedPositions();
+    saved[filter] = currentIndex;
+    localStorage.setItem(POS_STORAGE_KEY, JSON.stringify(saved));
+  }, [filter, currentIndex, filteredQuestions.length]);
+
+  // Auto-scroll active question button into view in right panel
+  useEffect(() => {
+    activeBtnRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [currentIndex, filter]);
+
   const curQ = filteredQuestions[currentIndex];
 
   const handleFilterChange = (next: StudyFilter) => {
     setFilter(next);
-    setCurrentIndex(0);
+    const saved = loadSavedPositions()[next] || 0;
+    setCurrentIndex(saved);
     if (next === 'all') {
       setSearchParams({});
     } else {
@@ -83,7 +120,7 @@ export default function StudyPage() {
   };
 
   const handleSelectOption = (optNum: number) => {
-    if (!curQ || revealedMap[curQ.id]) return;
+    if (!curQ || revealedMap[curQ.id] || alwaysShowAnswer) return;
     if (optNum > curQ.options.length) return;
     const nextSelected = [optNum];
     setSelectedMap((prev) => ({ ...prev, [curQ.id]: nextSelected }));
@@ -106,7 +143,35 @@ export default function StudyPage() {
     });
   };
 
-  // Keyboard shortcuts for desktop (1-4 to pick option, Left/Right to navigate)
+  const handleJump = (e: React.FormEvent) => {
+    e.preventDefault();
+    const num = parseInt(jumpInput.trim(), 10);
+    if (isNaN(num)) return;
+    // Match either 1-based position in current list OR question.id
+    const byId = filteredQuestions.findIndex((q) => q.id === num);
+    if (byId !== -1) {
+      setCurrentIndex(byId);
+      setJumpInput('');
+      return;
+    }
+    if (num >= 1 && num <= filteredQuestions.length) {
+      setCurrentIndex(num - 1);
+      setJumpInput('');
+    }
+  };
+
+  const jumpNextUnanswered = () => {
+    const nextIdx = filteredQuestions.findIndex(
+      (q, idx) => idx > currentIndex && !(questionStats[q.id]?.attempts > 0)
+    );
+    if (nextIdx !== -1) {
+      setCurrentIndex(nextIdx);
+    } else {
+      const firstIdx = filteredQuestions.findIndex((q) => !(questionStats[q.id]?.attempts > 0));
+      if (firstIdx !== -1) setCurrentIndex(firstIdx);
+    }
+  };
+
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
@@ -129,37 +194,65 @@ export default function StudyPage() {
   const pct =
     filteredQuestions.length > 0 ? Math.round(((currentIndex + 1) / filteredQuestions.length) * 100) : 0;
 
+  const chapterCounts = CHAPTERS.map((c) => ({
+    name: c,
+    count: questions.filter((q) => q.chapter === c).length,
+  }));
+
   return (
     <div className="space-y-4">
-      {/* Filter Pills */}
-      <div className="flex gap-2 overflow-x-auto pb-1 thin-scrollbar">
-        {[
-          { key: 'all', label: `Tất cả (${questions.length})` },
-          { key: 'critical', label: '60 Câu liệt', icon: AlertTriangle },
-          { key: 'srs', label: 'Lặp lại thông minh', icon: Sparkles },
-          { key: 'wrong', label: 'Câu hay sai', icon: XCircle },
-          { key: 'bookmark', label: `Đánh dấu (${bookmarkedIds.length})`, icon: Bookmark },
-          ...CHAPTERS.map((c) => ({ key: c, label: c })),
-        ].map((item) => {
-          const active = filter === item.key;
-          const isCrit = item.key === 'critical';
-          return (
-            <button
-              key={item.key}
-              type="button"
-              onClick={() => handleFilterChange(item.key as StudyFilter)}
-              className={`shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-1.5 ${
-                active
-                  ? isCrit
-                    ? 'bg-orange-500 text-white shadow-sm'
-                    : 'bg-blue-600 text-white shadow-sm'
-                  : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
-              }`}
-            >
-              {item.label}
-            </button>
-          );
-        })}
+      {/* Clean Wrapped Filter Area (No hidden horizontal scroll!) */}
+      <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/90 dark:border-slate-800 p-3 space-y-2.5 shadow-xs">
+        {/* Row 1: Modes */}
+        <div className="flex flex-wrap gap-1.5">
+          {[
+            { key: 'all', label: `Tất cả (${questions.length})` },
+            { key: 'critical', label: '60 Câu liệt', icon: AlertTriangle },
+            { key: 'srs', label: 'Lặp lại thông minh', icon: Sparkles },
+            { key: 'wrong', label: 'Câu hay sai', icon: XCircle },
+            { key: 'bookmark', label: `Đánh dấu (${bookmarkedIds.length})`, icon: Bookmark },
+          ].map((item) => {
+            const active = filter === item.key;
+            const isCrit = item.key === 'critical';
+            return (
+              <button
+                key={item.key}
+                type="button"
+                onClick={() => handleFilterChange(item.key as StudyFilter)}
+                className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
+                  active
+                    ? isCrit
+                      ? 'bg-orange-500 text-white shadow-xs'
+                      : 'bg-blue-600 text-white shadow-xs'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-700'
+                }`}
+              >
+                {item.label}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Row 2: 6 Chapters */}
+        <div className="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
+          {chapterCounts.map(({ name, count }) => {
+            const active = filter === name;
+            return (
+              <button
+                key={name}
+                type="button"
+                onClick={() => handleFilterChange(name)}
+                className={`px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-semibold transition-all ${
+                  active
+                    ? 'bg-blue-600 text-white shadow-xs'
+                    : 'bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 text-slate-600 dark:text-slate-300 hover:border-blue-400'
+                }`}
+              >
+                {name} <span className="opacity-75">({count})</span>
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {/* Empty state */}
@@ -172,30 +265,45 @@ export default function StudyPage() {
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-[1fr_270px] lg:grid-cols-[1fr_310px] gap-4 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_280px] lg:grid-cols-[1fr_320px] gap-4 items-start">
           {/* Left Column: Question & Navigation */}
-          <div className="space-y-4 min-w-0">
-            {/* Progress Header */}
-            <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-3 space-y-2">
-              <div className="flex items-center justify-between gap-2">
+          <div className="space-y-3.5 min-w-0">
+            {/* Progress & Quick Mode Bar */}
+            <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/90 dark:border-slate-800 p-3 space-y-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <span className="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-slate-100">
                     Câu {currentIndex + 1} / {filteredQuestions.length}
                   </span>
-                  <span className="text-[11px] text-slate-400 hidden sm:inline">
-                    (Phím tắt: 1–4 chọn, ← → chuyển câu)
+                  <span className="text-[11px] text-slate-400 hidden lg:inline">
+                    (Phím 1–4 chọn, ← → chuyển câu)
                   </span>
                 </div>
 
-                {revealedMap[curQ.id] && (
+                <div className="flex items-center gap-1.5">
+                  {revealedMap[curQ.id] && !alwaysShowAnswer && (
+                    <button
+                      type="button"
+                      onClick={handleRetryCurrent}
+                      className="h-8 px-2.5 rounded-xl text-xs font-bold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950 flex items-center gap-1"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" /> Làm lại
+                    </button>
+                  )}
                   <button
                     type="button"
-                    onClick={handleRetryCurrent}
-                    className="h-8 px-2.5 rounded-xl text-xs font-bold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950 flex items-center gap-1"
+                    onClick={() => setAlwaysShowAnswer((v) => !v)}
+                    className={`h-8 px-2.5 rounded-xl text-xs font-bold border flex items-center gap-1 transition-colors ${
+                      alwaysShowAnswer
+                        ? 'bg-emerald-50 border-emerald-300 text-emerald-700 dark:bg-emerald-950 dark:border-emerald-700 dark:text-emerald-300'
+                        : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+                    }`}
+                    title="Bật để xem sẵn đáp án đúng khi lướt câu hỏi"
                   >
-                    <RotateCcw className="w-3.5 h-3.5" /> Làm lại
+                    {alwaysShowAnswer ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
+                    <span>{alwaysShowAnswer ? 'Đang hiện đáp án' : 'Hiện đáp án'}</span>
                   </button>
-                )}
+                </div>
               </div>
 
               <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
@@ -212,15 +320,15 @@ export default function StudyPage() {
               displayIndex={currentIndex + 1}
               selectedAnswers={selectedMap[curQ.id] || []}
               onSelect={handleSelectOption}
-              showResult={Boolean(revealedMap[curQ.id])}
+              showResult={alwaysShowAnswer || Boolean(revealedMap[curQ.id])}
               isBookmarked={bookmarkedIds.includes(curQ.id)}
               onToggleBookmark={() => toggleBookmark(curQ.id)}
               tip={tipsMap.get(curQ.id) || null}
               allowTip
             />
 
-            {/* One-handed Prev / Next */}
-            <div className="flex items-center justify-between gap-3 pt-1">
+            {/* Prev / Next */}
+            <div className="flex items-center justify-between gap-3 pt-0.5">
               <button
                 type="button"
                 disabled={currentIndex === 0}
@@ -243,7 +351,7 @@ export default function StudyPage() {
             </div>
           </div>
 
-          {/* Right Column: Always-visible Question Grid */}
+          {/* Right Column: Always-visible Question Grid + Quick Jump */}
           <aside className="md:sticky md:top-20 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-4 shadow-xs space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="text-xs font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-200">
@@ -259,7 +367,36 @@ export default function StudyPage() {
               </div>
             </div>
 
-            <div className="grid grid-cols-6 md:grid-cols-5 gap-1.5 p-1 -m-1 max-h-64 md:max-h-[calc(100vh-13rem)] overflow-y-auto thin-scrollbar">
+            {/* Quick Jump & Next Unanswered */}
+            <div className="flex gap-1.5">
+              <form onSubmit={handleJump} className="flex-1 flex gap-1">
+                <input
+                  type="number"
+                  min={1}
+                  max={600}
+                  value={jumpInput}
+                  onChange={(e) => setJumpInput(e.target.value)}
+                  placeholder="Số câu..."
+                  className="w-full h-8 px-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+                <button
+                  type="submit"
+                  className="h-8 px-2.5 rounded-xl bg-slate-200 dark:bg-slate-700 text-xs font-bold shrink-0 hover:bg-slate-300 dark:hover:bg-slate-600"
+                >
+                  Đi
+                </button>
+              </form>
+              <button
+                type="button"
+                onClick={jumpNextUnanswered}
+                className="h-8 px-2.5 rounded-xl bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-300 text-[11px] font-bold shrink-0 hover:bg-blue-100"
+                title="Nhảy tới câu chưa làm tiếp theo"
+              >
+                Chưa làm →
+              </button>
+            </div>
+
+            <div className="grid grid-cols-6 md:grid-cols-5 gap-1.5 p-1 -m-1 max-h-64 md:max-h-[calc(100vh-16rem)] overflow-y-auto thin-scrollbar">
               {filteredQuestions.map((q, idx) => {
                 const st = questionStats[q.id];
                 const isCurrent = idx === currentIndex;
@@ -274,6 +411,7 @@ export default function StudyPage() {
                 return (
                   <button
                     key={q.id}
+                    ref={isCurrent ? activeBtnRef : null}
                     type="button"
                     onClick={() => setCurrentIndex(idx)}
                     className={`h-9 rounded-xl text-xs font-bold transition-all ${cls}`}
