@@ -6,12 +6,12 @@
   },
   {
     "id": 2,
-    "tip": "Khái niệm \"Làn đường\" chọn ý có cụm \"đủ chiều rộng cho xe chạy an toàn\".",
+    "tip": "Nhớ cụm từ: Làn đường là phần đường chia theo chiều dọc và \"có đủ chiều rộng cho xe chạy an toàn\".",
     "tipType": "keyword"
   },
   {
     "id": 3,
-    "tip": "Khổ giới hạn = giới hạn cả \"chiều rộng, chiều cao\".",
+    "tip": "\"Khổ giới hạn\" là giới hạn cả CHIỀU RỘNG và CHIỀU CAO của đường bộ (đáp án chỉ có 1 chiều là sai).",
     "tipType": "keyword"
   },
   {
@@ -46,17 +46,17 @@
   },
   {
     "id": 10,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 11,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 12,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -66,12 +66,12 @@
   },
   {
     "id": 14,
-    "tip": "Dừng xe = đứng yên TẠM THỜI; Đỗ xe = đứng yên KHÔNG giới hạn thời gian.",
+    "tip": "Phân biệt dễ nhớ: \"Dừng xe\" là đứng yên TẠM THỜI (không tắt máy, không rời vị trí lái); \"Đỗ xe\" là đứng yên KHÔNG giới hạn thời gian.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 15,
-    "tip": "Đỗ xe = đứng yên KHÔNG giới hạn thời gian (Dừng tạm thời, Đỗ không hạn).",
+    "tip": "Phân biệt dễ nhớ: \"Đỗ xe\" là đứng yên KHÔNG giới hạn thời gian; \"Dừng xe\" là đứng yên tạm thời.",
     "tipType": "memory-rhyme"
   },
   {
@@ -96,7 +96,7 @@
   },
   {
     "id": 20,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -111,17 +111,17 @@
   },
   {
     "id": 23,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 24,
-    "tip": "Đã lái xe là \"Bị nghiêm cấm\" nồng độ cồn (0%).",
+    "tip": "Luật quy định cấm tuyệt đối nồng độ cồn (0%) khi lái xe -> chọn ngay \"Bị nghiêm cấm\".",
     "tipType": "keyword"
   },
   {
     "id": 25,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -131,12 +131,12 @@
   },
   {
     "id": 27,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 28,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -146,12 +146,12 @@
   },
   {
     "id": 30,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 31,
-    "tip": "Hành vi vi phạm/nguy hiểm -> chọn ngay \"Bị nghiêm cấm\".",
+    "tip": "Các hành vi nguy hiểm (cồn, ma túy, bỏ trốn, làm giả biển số...) -> luôn chọn \"Bị nghiêm cấm\".",
     "tipType": "keyword"
   },
   {
@@ -171,7 +171,7 @@
   },
   {
     "id": 35,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -191,7 +191,7 @@
   },
   {
     "id": 39,
-    "tip": "Cố định vs Tạm thời -> luôn theo \"Biển báo hiệu tạm thời\".",
+    "tip": "Gặp cả biển cố định và biển tạm thời có ý nghĩa khác nhau -> luôn làm theo \"Biển báo hiệu tạm thời\".",
     "tipType": "keyword"
   },
   {
@@ -231,7 +231,7 @@
   },
   {
     "id": 47,
-    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tip": "Câu hỏi có được bám, kéo, đẩy, lùi, vượt ở chỗ nguy hiểm hay không -> luôn chọn \"Không được phép\".",
     "tipType": "keyword"
   },
   {
@@ -241,7 +241,7 @@
   },
   {
     "id": 49,
-    "tip": "Được dùng còi ban ngày: từ 05 giờ đến 22 giờ (22h–5h cấm còi khu dân cư).",
+    "tip": "Trong khu đông dân cư / bệnh viện, chỉ được bấm còi ban ngày từ 05 giờ đến 22 giờ (từ 22h đêm đến 5h sáng phải dùng đèn).",
     "tipType": "memory-rhyme"
   },
   {
@@ -251,7 +251,7 @@
   },
   {
     "id": 51,
-    "tip": "Trong khu đông dân cư / hầm đường bộ / gặp xe ngược chiều -> luôn dùng \"đèn chiếu gần (đèn cốt)\".",
+    "tip": "Đi trong khu dân cư có đèn đường, trong hầm đường bộ hoặc gặp xe ngược chiều -> luôn bật \"Đèn chiếu gần (đèn cốt)\" để không làm chói mắt.",
     "tipType": "keyword"
   },
   {
@@ -266,7 +266,7 @@
   },
   {
     "id": 54,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -276,7 +276,7 @@
   },
   {
     "id": 56,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -286,22 +286,22 @@
   },
   {
     "id": 58,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 59,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 60,
-    "tip": "Khoảng cách bánh xe cách lề/vỉa hè không quá 0,25 mét.",
+    "tip": "Khi dừng, đỗ xe sát lề đường/vỉa hè bên phải: bánh xe gần nhất không được cách xa quá 0,25 mét (25 cm).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 61,
-    "tip": "Dừng đỗ cách xe ngược chiều trên phố hẹp tối thiểu 20 mét.",
+    "tip": "Trên đường phố hẹp, phải dừng đỗ cách xe ô tô đang đỗ ngược chiều tối thiểu 20 mét để tránh kẹt xe.",
     "tipType": "memory-rhyme"
   },
   {
@@ -311,7 +311,7 @@
   },
   {
     "id": 63,
-    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tip": "Câu hỏi có được bám, kéo, đẩy, lùi, vượt ở chỗ nguy hiểm hay không -> luôn chọn \"Không được phép\".",
     "tipType": "keyword"
   },
   {
@@ -331,7 +331,7 @@
   },
   {
     "id": 67,
-    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tip": "Câu hỏi có được bám, kéo, đẩy, lùi, vượt ở chỗ nguy hiểm hay không -> luôn chọn \"Không được phép\".",
     "tipType": "keyword"
   },
   {
@@ -346,12 +346,12 @@
   },
   {
     "id": 70,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 71,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -366,7 +366,7 @@
   },
   {
     "id": 74,
-    "tip": "Gặp câu hỏi có được kéo/đẩy/bám/lùi/vượt nguy hiểm -> chọn \"Không được phép\".",
+    "tip": "Câu hỏi có được bám, kéo, đẩy, lùi, vượt ở chỗ nguy hiểm hay không -> luôn chọn \"Không được phép\".",
     "tipType": "keyword"
   },
   {
@@ -396,7 +396,7 @@
   },
   {
     "id": 80,
-    "tip": "Ban đêm (22h–5h) trong đô thị xin vượt: \"Chỉ được báo hiệu bằng đèn\".",
+    "tip": "Ban đêm (22h–5h sáng) trong đô thị khi xin vượt -> \"Chỉ được báo hiệu bằng đèn\" (không bấm còi).",
     "tipType": "keyword"
   },
   {
@@ -436,7 +436,7 @@
   },
   {
     "id": 88,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -456,12 +456,12 @@
   },
   {
     "id": 92,
-    "tip": "CÓ vòng xuyến: nhường xe đi từ bên TRÁI. (Không vòng xuyến nhường phải).",
+    "tip": "Ngã tư CÓ biển vòng xuyến: nhường cho xe đang đi từ BÊN TRÁI (xe đã ở trong vòng xuyến).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 93,
-    "tip": "KHÔNG vòng xuyến: nhường bên PHẢI. CÓ vòng xuyến: nhường bên TRÁI.",
+    "tip": "Ngã tư KHÔNG có biển vòng xuyến: nhường cho xe đi đến từ BÊN PHẢI của mình.",
     "tipType": "memory-rhyme"
   },
   {
@@ -471,7 +471,7 @@
   },
   {
     "id": 95,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -486,7 +486,7 @@
   },
   {
     "id": 98,
-    "tip": "Cầu hẹp, đường cong tầm nhìn hạn chế, xe ưu tiên phát tín hiệu -> \"Không được vượt\".",
+    "tip": "Cầu hẹp 1 làn, đường cong tầm nhìn bị che, hoặc xe ưu tiên đang bật còi/đèn -> chọn \"Không được vượt\".",
     "tipType": "keyword"
   },
   {
@@ -506,7 +506,7 @@
   },
   {
     "id": 102,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -531,7 +531,7 @@
   },
   {
     "id": 107,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -561,7 +561,7 @@
   },
   {
     "id": 113,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -581,12 +581,12 @@
   },
   {
     "id": 117,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 118,
-    "tip": "C1: tải trên 3.500 đến 7.500 kg; C: tải trên 7.500 kg.",
+    "tip": "Phân biệt bằng tải: Hạng B đến 3,5 tấn; Hạng C1 từ trên 3,5 đến 7,5 tấn; Hạng C trên 7,5 tấn.",
     "tipType": "memory-rhyme"
   },
   {
@@ -596,22 +596,22 @@
   },
   {
     "id": 120,
-    "tip": "Hạng D: trên 29 chỗ & giường nằm, đủ 27 tuổi.",
+    "tip": "Hạng D lái xe chở người trên 29 chỗ và xe giường nằm (người lái phải đủ 27 tuổi trở lên).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 121,
-    "tip": "Tuổi tối đa lái xe trên 29 chỗ: Nam 57, Nữ 55.",
+    "tip": "Tuổi tối đa lái xe khách trên 29 chỗ / giường nằm: Nam đủ 57 tuổi, Nữ đủ 55 tuổi.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 122,
-    "tip": "D1: 8–16 chỗ; D2: 16–29 chỗ (tuổi 24); D: trên 29 chỗ (tuổi 27).",
+    "tip": "D2 lái xe trên 16 đến 29 chỗ (đủ 24 tuổi). Nhớ: D1 (8–16 chỗ), D2 (16–29 chỗ), D (trên 29 chỗ).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 123,
-    "tip": "Từ 16 đến dưới 18 tuổi chỉ được lái \"Xe gắn máy\" (dưới 50cc).",
+    "tip": "Người đủ 16 đến dưới 18 tuổi chỉ được điều khiển \"Xe gắn máy\" (dung tích dưới 50 cm3).",
     "tipType": "memory-rhyme"
   },
   {
@@ -626,37 +626,37 @@
   },
   {
     "id": 126,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 127,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 128,
-    "tip": "C1: tải trên 3.500 đến 7.500 kg; C: tải trên 7.500 kg.",
+    "tip": "Phân biệt bằng tải: Hạng B đến 3,5 tấn; Hạng C1 từ trên 3,5 đến 7,5 tấn; Hạng C trên 7,5 tấn.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 129,
-    "tip": "C1: 3,5–7,5 tấn; C: trên 7,5 tấn.",
+    "tip": "Hạng C1 lái xe tải 3,5–7,5 tấn; Hạng C lái xe tải nặng trên 7,5 tấn.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 130,
-    "tip": "D1: 8–16 chỗ; D2: 16–29 chỗ; D: trên 29 chỗ & giường nằm.",
+    "tip": "Bằng chở khách: D1 là trên 8 đến 16 chỗ; D2 là trên 16 đến 29 chỗ; D là trên 29 chỗ và xe giường nằm.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 131,
-    "tip": "D1: 8–16 chỗ; D2: 16–29 chỗ (tuổi 24); D: trên 29 chỗ (tuổi 27).",
+    "tip": "D2 lái xe trên 16 đến 29 chỗ (đủ 24 tuổi). Nhớ: D1 (8–16 chỗ), D2 (16–29 chỗ), D (trên 29 chỗ).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 132,
-    "tip": "Hạng D: trên 29 chỗ & giường nằm, đủ 27 tuổi.",
+    "tip": "Hạng D lái xe chở người trên 29 chỗ và xe giường nằm (người lái phải đủ 27 tuổi trở lên).",
     "tipType": "memory-rhyme"
   },
   {
@@ -686,12 +686,12 @@
   },
   {
     "id": 138,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 139,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -711,72 +711,72 @@
   },
   {
     "id": 143,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 144,
-    "tip": "Xe gắn máy, xe máy chuyên dùng tối đa 40 km/h.",
+    "tip": "Xe gắn máy (dưới 50cc) và xe máy chuyên dùng tốc độ tối đa luôn là 40 km/h.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 145,
-    "tip": "Trong KDC: Đường đôi/2 làn+ = 60 km/h; Đường 2 chiều/1 làn = 50 km/h.",
+    "tip": "Trong khu đông dân cư: Đường đôi hoặc đường 1 chiều có từ 2 làn xe trở lên = tối đa 60 km/h; Đường 2 chiều hoặc 1 làn xe = tối đa 50 km/h.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 146,
-    "tip": "Trong KDC: Đường 2 chiều/1 làn = 50 km/h; Đường đôi/2 làn+ = 60 km/h.",
+    "tip": "Trong khu đông dân cư: Đường đôi hoặc đường 1 chiều có từ 2 làn xe trở lên = tối đa 60 km/h; Đường 2 chiều hoặc 1 làn xe = tối đa 50 km/h.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 147,
-    "tip": "Trong KDC: Đường 2 chiều/1 làn = 50 km/h; Đường đôi/2 làn+ = 60 km/h.",
+    "tip": "Trong khu đông dân cư: Đường đôi hoặc đường 1 chiều có từ 2 làn xe trở lên = tối đa 60 km/h; Đường 2 chiều hoặc 1 làn xe = tối đa 50 km/h.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 148,
-    "tip": "Trong KDC: Đường đôi/2 làn+ = 60 km/h; Đường 2 chiều/1 làn = 50 km/h.",
+    "tip": "Trong khu đông dân cư: Đường đôi hoặc đường 1 chiều có từ 2 làn xe trở lên = tối đa 60 km/h; Đường 2 chiều hoặc 1 làn xe = tối đa 50 km/h.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 149,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 150,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 151,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 152,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 153,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 154,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 155,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 156,
-    "tip": "Ngoài KDC (2 làn+): Con 90 - Khách>28/Tải>3.5t 80 - Buýt/Mô tô 70 - Kéo rơ moóc/Xi téc 60 (1 làn giảm 10).",
+    "tip": "Ngoài khu dân cư (đường đôi / 2 làn trở lên): Xe con, tải ≤3,5 tấn: 90 km/h; Xe khách >28 chỗ, tải >3,5 tấn: 80 km/h; Xe buýt, mô tô: 70 km/h; Xe kéo rơ moóc, trộn bê tông: 60 km/h. (Nếu đường 1 làn thì giảm 10 km/h mỗi mức).",
     "tipType": "memory-rhyme"
   },
   {
@@ -786,27 +786,27 @@
   },
   {
     "id": 158,
-    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tip": "Mẹo nhớ khoảng cách an toàn: Lấy tốc độ lớn nhất trừ 30 (60 km/h → 35m; 60–80 km/h → 55m; 80–100 km/h → 70m; 100–120 km/h → 100m).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 159,
-    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tip": "Mẹo nhớ khoảng cách an toàn: Lấy tốc độ lớn nhất trừ 30 (60 km/h → 35m; 60–80 km/h → 55m; 80–100 km/h → 70m; 100–120 km/h → 100m).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 160,
-    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tip": "Mẹo nhớ khoảng cách an toàn: Lấy tốc độ lớn nhất trừ 30 (60 km/h → 35m; 60–80 km/h → 55m; 80–100 km/h → 70m; 100–120 km/h → 100m).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 161,
-    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tip": "Mẹo nhớ khoảng cách an toàn: Lấy tốc độ lớn nhất trừ 30 (60 km/h → 35m; 60–80 km/h → 55m; 80–100 km/h → 70m; 100–120 km/h → 100m).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 162,
-    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tip": "Mẹo nhớ khoảng cách an toàn: Lấy tốc độ lớn nhất trừ 30 (60 km/h → 35m; 60–80 km/h → 55m; 80–100 km/h → 70m; 100–120 km/h → 100m).",
     "tipType": "memory-rhyme"
   },
   {
@@ -821,12 +821,12 @@
   },
   {
     "id": 165,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 166,
-    "tip": "Mẹo khoảng cách: 60km/h->35m; 60-80->55m; 80-100->70m; 100-120->100m (lấy tốc độ lớn trừ 30).",
+    "tip": "Mẹo nhớ khoảng cách an toàn: Lấy tốc độ lớn nhất trừ 30 (60 km/h → 35m; 60–80 km/h → 55m; 80–100 km/h → 70m; 100–120 km/h → 100m).",
     "tipType": "memory-rhyme"
   },
   {
@@ -841,7 +841,7 @@
   },
   {
     "id": 169,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -851,12 +851,12 @@
   },
   {
     "id": 171,
-    "tip": "Lái xe liên tục không quá 4 giờ.",
+    "tip": "Người lái xe ô tô kinh doanh vận tải không được lái liên tục quá 4 giờ.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 172,
-    "tip": "Làm việc trong 1 ngày không quá 10 giờ.",
+    "tip": "Tổng thời gian làm việc của tài xế kinh doanh vận tải trong 1 ngày không quá 10 giờ.",
     "tipType": "memory-rhyme"
   },
   {
@@ -866,12 +866,12 @@
   },
   {
     "id": 174,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 175,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -881,12 +881,12 @@
   },
   {
     "id": 177,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
     "id": 178,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -896,7 +896,7 @@
   },
   {
     "id": 180,
-    "tip": "Các ý đều đúng quy chuẩn an toàn -> chọn \"Cả hai/ba ý trên\".",
+    "tip": "Khi đọc thấy các phương án phía trên đều mô tả đúng quy tắc an toàn, không có ý nào sai -> chọn \"Cả hai/ba ý trên\".",
     "tipType": "pattern"
   },
   {
@@ -911,22 +911,22 @@
   },
   {
     "id": 183,
-    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tip": "Các câu về văn hóa giao thông và phòng cháy chữa cháy: nếu các ý đều đúng chuẩn mực đạo đức & an toàn -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 184,
-    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tip": "Các câu về văn hóa giao thông và phòng cháy chữa cháy: nếu các ý đều đúng chuẩn mực đạo đức & an toàn -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 185,
-    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tip": "Các câu về văn hóa giao thông và phòng cháy chữa cháy: nếu các ý đều đúng chuẩn mực đạo đức & an toàn -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 186,
-    "tip": "Qua vũng nước có xe mô tô bên cạnh: giảm tốc độ cho xe chạy chậm.",
+    "tip": "Đi qua vũng nước cạnh người đi xe máy: giảm tốc độ chạy chậm để không bắn nước bẩn vào người khác.",
     "tipType": "keyword"
   },
   {
@@ -936,7 +936,7 @@
   },
   {
     "id": 188,
-    "tip": "Máu phun thành tia (động mạch) -> cầm máu KHÔNG trực tiếp (chặn động mạch).",
+    "tip": "Máu phun thành tia là đứt động mạch -> phải cầm máu KHÔNG trực tiếp (chặn động mạch phía trên vết thương).",
     "tipType": "keyword"
   },
   {
@@ -966,7 +966,7 @@
   },
   {
     "id": 194,
-    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tip": "Các câu về văn hóa giao thông và phòng cháy chữa cháy: nếu các ý đều đúng chuẩn mực đạo đức & an toàn -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -976,12 +976,12 @@
   },
   {
     "id": 196,
-    "tip": "Ngừng thở: đặt nằm ngửa, khai thông đường thở rồi mới hô hấp nhân tạo.",
+    "tip": "Người ngừng thở: bước 1 đặt nằm ngửa & khai thông đường thở, sau đó mới hô hấp nhân tạo.",
     "tipType": "pattern"
   },
   {
     "id": 197,
-    "tip": "Bỏ trốn hoặc cố ý không cứu giúp người bị tai nạn -> \"Bị nghiêm cấm\".",
+    "tip": "Bỏ trốn sau khi gây tai nạn hoặc cố ý không cứu giúp người bị nạn -> luôn chọn \"Bị nghiêm cấm\".",
     "tipType": "keyword"
   },
   {
@@ -1006,12 +1006,12 @@
   },
   {
     "id": 202,
-    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tip": "Các câu về văn hóa giao thông và phòng cháy chữa cháy: nếu các ý đều đúng chuẩn mực đạo đức & an toàn -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 203,
-    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tip": "Các câu về văn hóa giao thông và phòng cháy chữa cháy: nếu các ý đều đúng chuẩn mực đạo đức & an toàn -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1021,7 +1021,7 @@
   },
   {
     "id": 205,
-    "tip": "Phần văn hóa & PCCC: các ý đều mang tính trách nhiệm, an toàn -> chọn ý tổng hợp.",
+    "tip": "Các câu về văn hóa giao thông và phòng cháy chữa cháy: nếu các ý đều đúng chuẩn mực đạo đức & an toàn -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1056,12 +1056,12 @@
   },
   {
     "id": 212,
-    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tip": "Cả khi LÊN dốc cao và XUỐNG dốc dài đều phải \"về số thấp\" để tận dụng lực kéo và phanh động cơ (tuyệt đối không về số 0/mo).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 213,
-    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tip": "Cả khi LÊN dốc cao và XUỐNG dốc dài đều phải \"về số thấp\" để tận dụng lực kéo và phanh động cơ (tuyệt đối không về số 0/mo).",
     "tipType": "memory-rhyme"
   },
   {
@@ -1091,12 +1091,12 @@
   },
   {
     "id": 219,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 220,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1111,12 +1111,12 @@
   },
   {
     "id": 223,
-    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tip": "Cả khi LÊN dốc cao và XUỐNG dốc dài đều phải \"về số thấp\" để tận dụng lực kéo và phanh động cơ (tuyệt đối không về số 0/mo).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 224,
-    "tip": "Qua đường ngập nước: ước lượng độ ngập, về số thấp, giữ đều ga.",
+    "tip": "Lái xe qua đường ngập nước: quan sát ước lượng độ ngập an toàn, về số thấp và giữ đều ga (không rồ ga hay để chết máy).",
     "tipType": "keyword"
   },
   {
@@ -1131,27 +1131,27 @@
   },
   {
     "id": 227,
-    "tip": "Chữ BRAKE + dấu (!) đỏ = Đang sử dụng phanh đỗ.",
+    "tip": "Đèn chữ BRAKE và dấu chấm than (!) màu đỏ = Phanh tay (phanh đỗ) đang kéo.",
     "tipType": "pattern"
   },
   {
     "id": 228,
-    "tip": "Hình bình dầu nhỏ giọt = Áp suất dầu ở mức thấp.",
+    "tip": "Đèn hình bình dầu đang nhỏ giọt = Áp suất dầu bôi trơn động cơ ở mức thấp.",
     "tipType": "pattern"
   },
   {
     "id": 229,
-    "tip": "Hình ô tô mở cửa = Cửa xe đóng chưa chặt.",
+    "tip": "Đèn hình chiếc xe có 2 cánh cửa mở = Cửa xe đóng chưa chặt.",
     "tipType": "pattern"
   },
   {
     "id": 230,
-    "tip": "Hình người thắt dây chéo = Chưa cài dây đai an toàn.",
+    "tip": "Đèn hình người có dây chéo ngang ngực = Người ngồi ghế trước chưa thắt dây an toàn.",
     "tipType": "pattern"
   },
   {
     "id": 231,
-    "tip": "Hình trụ bơm xăng = Sắp hết nhiên liệu.",
+    "tip": "Đèn hình cây xăng = Xe sắp hết nhiên liệu.",
     "tipType": "pattern"
   },
   {
@@ -1161,17 +1161,17 @@
   },
   {
     "id": 233,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 234,
-    "tip": "Mở cửa xe xuống: quan sát trước-sau-bên mở, mở HÉ cửa trước rồi mới mở đủ xuống.",
+    "tip": "Mở cửa ô tô đúng cách: quan sát phía trước, phía sau và bên mở cửa → mở HÉ cánh cửa trước → an toàn mới mở đủ để xuống.",
     "tipType": "keyword"
   },
   {
     "id": 235,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1186,12 +1186,12 @@
   },
   {
     "id": 238,
-    "tip": "Động cơ đang nổ, chỉnh ghế lái phải để cần số ở N, P hoặc số 0.",
+    "tip": "Khi xe đã nổ máy, muốn chỉnh ghế lái phải đưa cần số về N (mo), P (đỗ) hoặc số 0 để xe không tự trôi.",
     "tipType": "keyword"
   },
   {
     "id": 239,
-    "tip": "Xe số tự động: KHÔNG dùng chân trái; chỉ dùng chân phải điều khiển ga và phanh.",
+    "tip": "Lái xe số tự động: KHÔNG dùng chân trái; chỉ dùng chân phải để điều khiển cả bàn đạp ga và bàn đạp phanh.",
     "tipType": "memory-rhyme"
   },
   {
@@ -1201,7 +1201,7 @@
   },
   {
     "id": 241,
-    "tip": "Gặp đèn pha chói mắt: giảm tốc, giữ vững tay lái, nhìn chếch sang lề bên PHẢI.",
+    "tip": "Bị đèn pha xe ngược chiều làm chói mắt: giảm tốc độ, giữ vững tay lái và nhìn chếch sang lề đường BÊN PHẢI.",
     "tipType": "keyword"
   },
   {
@@ -1211,7 +1211,7 @@
   },
   {
     "id": 243,
-    "tip": "Đường nhiều ổ gà: giảm tốc độ, về số thấp, giữ đều ga.",
+    "tip": "Đường nhiều ổ gà: giảm tốc độ, về số thấp và giữ đều ga đi qua.",
     "tipType": "keyword"
   },
   {
@@ -1231,7 +1231,7 @@
   },
   {
     "id": 247,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1251,12 +1251,12 @@
   },
   {
     "id": 251,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 252,
-    "tip": "Lên dốc cao hay xuống dốc dài đều \"về số thấp\" (tuyệt đối không về số N hay cắt côn).",
+    "tip": "Cả khi LÊN dốc cao và XUỐNG dốc dài đều phải \"về số thấp\" để tận dụng lực kéo và phanh động cơ (tuyệt đối không về số 0/mo).",
     "tipType": "memory-rhyme"
   },
   {
@@ -1276,17 +1276,17 @@
   },
   {
     "id": 256,
-    "tip": "Mở cửa xe xuống: quan sát trước-sau-bên mở, mở HÉ cửa trước rồi mới mở đủ xuống.",
+    "tip": "Mở cửa ô tô đúng cách: quan sát phía trước, phía sau và bên mở cửa → mở HÉ cánh cửa trước → an toàn mới mở đủ để xuống.",
     "tipType": "keyword"
   },
   {
     "id": 257,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 258,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1301,17 +1301,17 @@
   },
   {
     "id": 261,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 262,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 263,
-    "tip": "Kỹ thuật an toàn gồm nhiều bước bổ trợ nhau -> chọn ý tổng hợp.",
+    "tip": "Kỹ thuật lái xe an toàn thường gồm nhiều thao tác phối hợp -> các ý đều đúng nên chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1321,7 +1321,7 @@
   },
   {
     "id": 265,
-    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tip": "Các câu về yêu cầu an toàn kỹ thuật: nếu các ý trên đều hợp lý -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1331,7 +1331,7 @@
   },
   {
     "id": 267,
-    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tip": "Các câu về yêu cầu an toàn kỹ thuật: nếu các ý trên đều hợp lý -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1341,27 +1341,27 @@
   },
   {
     "id": 269,
-    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tip": "Các câu về yêu cầu an toàn kỹ thuật: nếu các ý trên đều hợp lý -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 270,
-    "tip": "Hệ thống lái: dùng để \"thay đổi hướng chuyển động\".",
+    "tip": "Hệ thống lái: dùng để \"thay đổi hướng chuyển động\" của xe.",
     "tipType": "keyword"
   },
   {
     "id": 271,
-    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tip": "Các câu về yêu cầu an toàn kỹ thuật: nếu các ý trên đều hợp lý -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 272,
-    "tip": "Động cơ Diesel KHÔNG dùng tia lửa điện (chỉ loại đáp án có \"không có tia lửa điện\").",
+    "tip": "Động cơ Diesel (máy dầu) tự cháy bằng nén áp suất cao, KHÔNG dùng bugi đánh lửa -> loại bỏ các đáp án có chữ \"không có tia lửa điện\".",
     "tipType": "keyword"
   },
   {
     "id": 273,
-    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tip": "Các câu về yêu cầu an toàn kỹ thuật: nếu các ý trên đều hợp lý -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
@@ -1371,7 +1371,7 @@
   },
   {
     "id": 275,
-    "tip": "Động cơ 4 kỳ: pít tông thực hiện 4 hành trình, 1 lần sinh công.",
+    "tip": "Động cơ 4 kỳ: pít tông đi 4 hành trình (Nạp - Nén - Nổ - Xả) và chỉ có 1 lần sinh công.",
     "tipType": "keyword"
   },
   {
@@ -1381,12 +1381,12 @@
   },
   {
     "id": 277,
-    "tip": "Niên hạn: Xe tải = 25 năm; Xe chở người >8 chỗ = 20 năm.",
+    "tip": "Niên hạn sử dụng ô tô tính từ năm sản xuất: Xe tải = 25 năm; Xe chở người trên 8 chỗ = 20 năm.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 278,
-    "tip": "Niên hạn: Xe chở người >8 chỗ = 20 năm; Xe tải = 25 năm.",
+    "tip": "Niên hạn sử dụng ô tô tính từ năm sản xuất: Xe tải = 25 năm; Xe chở người trên 8 chỗ = 20 năm.",
     "tipType": "memory-rhyme"
   },
   {
@@ -1401,42 +1401,42 @@
   },
   {
     "id": 281,
-    "tip": "Ly hợp (côn): truyền hoặc ngắt truyền động từ động cơ đến hộp số.",
+    "tip": "Ly hợp (chân côn): dùng để truyền hoặc ngắt truyền động từ động cơ đến hộp số.",
     "tipType": "keyword"
   },
   {
     "id": 282,
-    "tip": "Hộp số: truyền/thay đổi mô men và giúp xe \"chuyển động lùi\".",
+    "tip": "Hộp số: dùng để thay đổi mô men và giúp xe \"chuyển động lùi\".",
     "tipType": "keyword"
   },
   {
     "id": 283,
-    "tip": "Hệ thống lái: dùng để \"thay đổi hướng chuyển động\".",
+    "tip": "Hệ thống lái: dùng để \"thay đổi hướng chuyển động\" của xe.",
     "tipType": "keyword"
   },
   {
     "id": 284,
-    "tip": "Hệ thống phanh: dùng để \"giảm tốc độ, dừng chuyển động\".",
+    "tip": "Hệ thống phanh: dùng để \"giảm tốc độ, dừng chuyển động\" và giữ xe đứng yên trên dốc.",
     "tipType": "keyword"
   },
   {
     "id": 285,
-    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tip": "Các câu về yêu cầu an toàn kỹ thuật: nếu các ý trên đều hợp lý -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 286,
-    "tip": "Hình nhiệt kế trên sóng nước = Nhiệt độ nước làm mát quá ngưỡng.",
+    "tip": "Hình nhiệt kế trên gợn sóng màu đỏ = Nhiệt độ nước làm mát động cơ quá nóng.",
     "tipType": "pattern"
   },
   {
     "id": 287,
-    "tip": "Hình khối động cơ màu vàng = Cần kiểm tra động cơ (Check Engine).",
+    "tip": "Hình khối động cơ màu vàng = Báo hiệu cần kiểm tra động cơ (Check Engine).",
     "tipType": "pattern"
   },
   {
     "id": 288,
-    "tip": "Hình mặt cắt lốp có dấu (!) = Áp suất lốp không đủ.",
+    "tip": "Hình mặt cắt lốp xe có dấu (!) màu vàng = Áp suất lốp không đủ (lốp non hơi).",
     "tipType": "pattern"
   },
   {
@@ -1466,32 +1466,32 @@
   },
   {
     "id": 294,
-    "tip": "Yêu cầu kỹ thuật đầy đủ -> chọn ý tổng hợp.",
+    "tip": "Các câu về yêu cầu an toàn kỹ thuật: nếu các ý trên đều hợp lý -> chọn ý tổng hợp.",
     "tipType": "pattern"
   },
   {
     "id": 295,
-    "tip": "Hình vô lăng + dấu (!) = Hệ thống lái gặp sự cố.",
+    "tip": "Hình vô lăng kèm dấu (!) = Hệ thống lái đang gặp sự cố.",
     "tipType": "pattern"
   },
   {
     "id": 296,
-    "tip": "Con đội chữ X = Dùng để kích (nâng) xe ô tô.",
+    "tip": "Thiết bị hình chữ X có tay quay = Con đội dùng để kích (nâng) xe khi thay lốp.",
     "tipType": "pattern"
   },
   {
     "id": 297,
-    "tip": "Búa thoát hiểm màu đỏ = Phá cửa kính khẩn cấp.",
+    "tip": "Búa đầu nhọn màu đỏ = Búa thoát hiểm dùng để phá cửa kính khi khẩn cấp.",
     "tipType": "pattern"
   },
   {
     "id": 298,
-    "tip": "Bình cứu hỏa = Chữa cháy khi hỏa hoạn.",
+    "tip": "Bình màu đỏ = Bình chữa cháy dùng khi xe xảy ra hỏa hoạn.",
     "tipType": "pattern"
   },
   {
     "id": 299,
-    "tip": "Tam giác đôi màu đỏ = Đèn cảnh báo nguy hiểm.",
+    "tip": "Nút bấm có hình 2 tam giác lồng nhau màu đỏ = Đèn cảnh báo nguy hiểm (đèn khẩn cấp).",
     "tipType": "pattern"
   },
   {
@@ -1596,7 +1596,7 @@
   },
   {
     "id": 320,
-    "tip": "Quy tắc 2025: Biển cấm rẽ trái KHÔNG cấm quay đầu; Biển cấm quay đầu KHÔNG cấm rẽ trái.",
+    "tip": "Quy tắc mới: Biển cấm rẽ trái KHÔNG cấm quay đầu; ngược lại biển cấm quay đầu cũng KHÔNG cấm rẽ trái (trừ khi biển vẽ cả 2 mũi tên bị gạch).",
     "tipType": "memory-rhyme"
   },
   {
@@ -1616,12 +1616,12 @@
   },
   {
     "id": 324,
-    "tip": "Quy tắc 2025: Biển cấm rẽ trái KHÔNG cấm quay đầu; Biển cấm quay đầu KHÔNG cấm rẽ trái.",
+    "tip": "Quy tắc mới: Biển cấm rẽ trái KHÔNG cấm quay đầu; ngược lại biển cấm quay đầu cũng KHÔNG cấm rẽ trái (trừ khi biển vẽ cả 2 mũi tên bị gạch).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 325,
-    "tip": "Nền đỏ gạch ngang trắng = Cấm đi ngược chiều; Tròn trắng viền đỏ = Đường cấm.",
+    "tip": "Phân biệt 2 biển hay nhầm: Biển tròn NỀN ĐỎ có gạch ngang trắng = \"Cấm đi ngược chiều\"; Biển tròn NỀN TRẮNG viền đỏ = \"Đường cấm\".",
     "tipType": "pattern"
   },
   {
@@ -1631,17 +1631,17 @@
   },
   {
     "id": 327,
-    "tip": "Cấm đỗ ngày lẻ = 1 gạch trắng (I); Cấm đỗ ngày chẵn = 2 gạch trắng (II). Cấm đỗ cả ngày cũng cấm luôn chẵn/lẻ.",
+    "tip": "Mẹo nhớ gạch trắng: 1 gạch (I) = Cấm đỗ ngày LẺ; 2 gạch (II) = Cấm đỗ ngày CHẴN. Biển cấm đỗ cả ngày (không gạch) thì cấm luôn cả chẵn lẫn lẻ.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 328,
-    "tip": "1 gạch trắng = cấm ngày lẻ; 2 gạch trắng = cấm ngày chẵn.",
+    "tip": "Mẹo nhớ gạch trắng: 1 gạch (I) = Cấm đỗ ngày LẺ; 2 gạch (II) = Cấm đỗ ngày CHẴN (cộng thêm biển cấm đỗ thông thường).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 329,
-    "tip": "Biển STOP: mọi xe kể cả xe ưu tiên đều PHẢI dừng lại.",
+    "tip": "Biển hình bát giác chữ STOP: hiệu lực cao nhất trong các biển báo, mọi xe kể cả xe ưu tiên đều PHẢI dừng lại.",
     "tipType": "keyword"
   },
   {
@@ -1796,7 +1796,7 @@
   },
   {
     "id": 360,
-    "tip": "Biển nền đen chữ \"ĐÊM 70\" kèm giờ 22:00-5:00 = Tốc độ tối đa ban đêm.",
+    "tip": "Biển nền đen ghi chữ \"ĐÊM 70\" kèm khung giờ 22:00 – 5:00 = Tốc độ tối đa cho phép về ban đêm.",
     "tipType": "pattern"
   },
   {
@@ -1811,7 +1811,7 @@
   },
   {
     "id": 363,
-    "tip": "Biển chữ nhật nền xanh lá gạch chéo đỏ = Kết thúc đường cao tốc.",
+    "tip": "Biển chỉ dẫn cao tốc thường có nền XANH LÁ: có vạch đỏ gạch chéo = \"Kết thúc đường cao tốc\".",
     "tipType": "pattern"
   },
   {
@@ -1906,12 +1906,12 @@
   },
   {
     "id": 382,
-    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tip": "Tam giác đỉnh CHÚC XUỐNG = Giao với đường ưu tiên (mình phải nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
     "tipType": "memory-rhyme"
   },
   {
     "id": 383,
-    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tip": "Tam giác đỉnh CHÚC XUỐNG = Giao với đường ưu tiên (mình phải nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
     "tipType": "memory-rhyme"
   },
   {
@@ -1926,7 +1926,7 @@
   },
   {
     "id": 386,
-    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tip": "Tam giác đỉnh CHÚC XUỐNG = Giao với đường ưu tiên (mình phải nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
     "tipType": "memory-rhyme"
   },
   {
@@ -1936,7 +1936,7 @@
   },
   {
     "id": 388,
-    "tip": "Tam giác đỉnh XUỐNG = Giao với đường ưu tiên (mình nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
+    "tip": "Tam giác đỉnh CHÚC XUỐNG = Giao với đường ưu tiên (mình phải nhường). Tam giác đỉnh LÊN có mũi tên đậm = Giao với đường không ưu tiên (mình được ưu tiên).",
     "tipType": "memory-rhyme"
   },
   {
@@ -1956,17 +1956,17 @@
   },
   {
     "id": 392,
-    "tip": "Đảo phân cách ở TRÊN = Bắt đầu đường đôi; Đảo ở DƯỚI = Kết thúc đường đôi.",
+    "tip": "Nhìn vị trí cục đen (dải phân cách) trong tam giác: Cục đen ở TRÊN = Bắt đầu đường đôi; Cục đen ở DƯỚI = Kết thúc đường đôi.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 393,
-    "tip": "Đảo phân cách ở TRÊN = Bắt đầu đường đôi; Đảo ở DƯỚI = Kết thúc đường đôi.",
+    "tip": "Nhìn vị trí cục đen (dải phân cách) trong tam giác: Cục đen ở TRÊN = Bắt đầu đường đôi; Cục đen ở DƯỚI = Kết thúc đường đôi.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 394,
-    "tip": "Đảo phân cách ở TRÊN = Bắt đầu đường đôi; Đảo ở DƯỚI = Kết thúc đường đôi.",
+    "tip": "Nhìn vị trí cục đen (dải phân cách) trong tam giác: Cục đen ở TRÊN = Bắt đầu đường đôi; Cục đen ở DƯỚI = Kết thúc đường đôi.",
     "tipType": "memory-rhyme"
   },
   {
@@ -2171,7 +2171,7 @@
   },
   {
     "id": 435,
-    "tip": "Nền trắng viền xanh gạch đen: gạch số = hết tối đa; gạch trơn = hết mọi lệnh cấm. Nền xanh gạch đỏ = hết tối thiểu.",
+    "tip": "Biển tròn nền trắng gạch đen: gạch đè lên số = hết tốc độ tối đa; gạch trơn không số = hết mọi lệnh cấm. Biển nền xanh gạch đỏ = hết tốc độ tối thiểu.",
     "tipType": "pattern"
   },
   {
@@ -2181,7 +2181,7 @@
   },
   {
     "id": 437,
-    "tip": "Nền trắng viền xanh gạch đen: gạch số = hết tối đa; gạch trơn = hết mọi lệnh cấm. Nền xanh gạch đỏ = hết tối thiểu.",
+    "tip": "Biển tròn nền trắng gạch đen: gạch đè lên số = hết tốc độ tối đa; gạch trơn không số = hết mọi lệnh cấm. Biển nền xanh gạch đỏ = hết tốc độ tối thiểu.",
     "tipType": "pattern"
   },
   {
@@ -2191,7 +2191,7 @@
   },
   {
     "id": 439,
-    "tip": "Nền trắng viền xanh gạch đen: gạch số = hết tối đa; gạch trơn = hết mọi lệnh cấm. Nền xanh gạch đỏ = hết tối thiểu.",
+    "tip": "Biển tròn nền trắng gạch đen: gạch đè lên số = hết tốc độ tối đa; gạch trơn không số = hết mọi lệnh cấm. Biển nền xanh gạch đỏ = hết tốc độ tối thiểu.",
     "tipType": "pattern"
   },
   {
@@ -2316,7 +2316,7 @@
   },
   {
     "id": 464,
-    "tip": "Biển chữ nhật nền xanh lá gạch chéo đỏ = Kết thúc đường cao tốc.",
+    "tip": "Biển chỉ dẫn cao tốc thường có nền XANH LÁ: có vạch đỏ gạch chéo = \"Kết thúc đường cao tốc\".",
     "tipType": "pattern"
   },
   {
@@ -2381,17 +2381,17 @@
   },
   {
     "id": 477,
-    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tip": "Nhớ màu và nét vạch kẻ đường: Vạch VÀNG chia 2 chiều ngược nhau (tim đường); Vạch TRẮNG chia các làn cùng chiều. Nét ĐỨT được đè qua, nét LIỀN cấm đè.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 478,
-    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tip": "Nhớ màu và nét vạch kẻ đường: Vạch VÀNG chia 2 chiều ngược nhau (tim đường); Vạch TRẮNG chia các làn cùng chiều. Nét ĐỨT được đè qua, nét LIỀN cấm đè.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 479,
-    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tip": "Nhớ màu và nét vạch kẻ đường: Vạch VÀNG chia 2 chiều ngược nhau (tim đường); Vạch TRẮNG chia các làn cùng chiều. Nét ĐỨT được đè qua, nét LIỀN cấm đè.",
     "tipType": "memory-rhyme"
   },
   {
@@ -2406,7 +2406,7 @@
   },
   {
     "id": 482,
-    "tip": "Vạch VÀNG phân chia 2 chiều (tim đường); Vạch TRẮNG phân chia làn cùng chiều; Nét ĐỨT được đè, nét LIỀN cấm đè.",
+    "tip": "Nhớ màu và nét vạch kẻ đường: Vạch VÀNG chia 2 chiều ngược nhau (tim đường); Vạch TRẮNG chia các làn cùng chiều. Nét ĐỨT được đè qua, nét LIỀN cấm đè.",
     "tipType": "memory-rhyme"
   },
   {
@@ -2436,12 +2436,12 @@
   },
   {
     "id": 488,
-    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tip": "Xét thứ tự đi trước từ trên xuống: (1) Xe đã vào trong ngã tư trước; (2) Xe ưu tiên bật còi/đèn (Chữa cháy → Quân sự → Công an → Cứu thương); (3) Xe trên đường ưu tiên; (4) Bên phải trống → Rẽ phải → Đi thẳng → Rẽ trái.",
     "tipType": "memory-rhyme"
   },
   {
     "id": 489,
-    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tip": "Xét thứ tự đi trước từ trên xuống: (1) Xe đã vào trong ngã tư trước; (2) Xe ưu tiên bật còi/đèn (Chữa cháy → Quân sự → Công an → Cứu thương); (3) Xe trên đường ưu tiên; (4) Bên phải trống → Rẽ phải → Đi thẳng → Rẽ trái.",
     "tipType": "memory-rhyme"
   },
   {
@@ -2466,7 +2466,7 @@
   },
   {
     "id": 494,
-    "tip": "Thứ tự xe ưu tiên: Xe chữa cháy (Hỏa) > Quân sự > Công an > Cứu thương.",
+    "tip": "Thứ tự quyền ưu tiên của 4 loại xe (khi đang bật còi/đèn làm nhiệm vụ): Chữa cháy đi đầu → Quân sự → Công an → Cứu thương.",
     "tipType": "memory-rhyme"
   },
   {
@@ -2561,7 +2561,7 @@
   },
   {
     "id": 513,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
@@ -2571,7 +2571,7 @@
   },
   {
     "id": 515,
-    "tip": "Ô tô không được kéo theo 2 xe hoặc kéo rơ moóc/xe thô sơ sai quy định.",
+    "tip": "Ô tô không được kéo theo 2 xe một lúc, và không được kéo xe thô sơ/xe mô tô ba bánh hoặc kéo khi đang móc rơ moóc.",
     "tipType": "keyword"
   },
   {
@@ -2586,7 +2586,7 @@
   },
   {
     "id": 518,
-    "tip": "Ô tô không được kéo theo 2 xe hoặc kéo rơ moóc/xe thô sơ sai quy định.",
+    "tip": "Ô tô không được kéo theo 2 xe một lúc, và không được kéo xe thô sơ/xe mô tô ba bánh hoặc kéo khi đang móc rơ moóc.",
     "tipType": "keyword"
   },
   {
@@ -2646,12 +2646,12 @@
   },
   {
     "id": 530,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
     "id": 531,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
@@ -2676,7 +2676,7 @@
   },
   {
     "id": 536,
-    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tip": "Xét thứ tự đi trước từ trên xuống: (1) Xe đã vào trong ngã tư trước; (2) Xe ưu tiên bật còi/đèn (Chữa cháy → Quân sự → Công an → Cứu thương); (3) Xe trên đường ưu tiên; (4) Bên phải trống → Rẽ phải → Đi thẳng → Rẽ trái.",
     "tipType": "memory-rhyme"
   },
   {
@@ -2696,7 +2696,7 @@
   },
   {
     "id": 540,
-    "tip": "5 bước giải sa hình: Nhất chớm (vào giao lộ) -> Nhì ưu (Hỏa-Sự-Công-Thương) -> Tam đường (biển ưu tiên) -> Tứ hướng (phải trống-rẽ phải-đi thẳng-rẽ trái).",
+    "tip": "Xét thứ tự đi trước từ trên xuống: (1) Xe đã vào trong ngã tư trước; (2) Xe ưu tiên bật còi/đèn (Chữa cháy → Quân sự → Công an → Cứu thương); (3) Xe trên đường ưu tiên; (4) Bên phải trống → Rẽ phải → Đi thẳng → Rẽ trái.",
     "tipType": "memory-rhyme"
   },
   {
@@ -2756,7 +2756,7 @@
   },
   {
     "id": 552,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
@@ -2771,12 +2771,12 @@
   },
   {
     "id": 555,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
     "id": 556,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
@@ -2881,27 +2881,27 @@
   },
   {
     "id": 577,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
     "id": 578,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
     "id": 579,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
     "id": 580,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
     "id": 581,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
@@ -2986,12 +2986,12 @@
   },
   {
     "id": 598,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {
     "id": 599,
-    "tip": "Không vượt nơi giao nhau/vạch liền vàng; gặp xe đang lùi hoặc xe container rẽ phải thì giảm tốc nhường đường.",
+    "tip": "Quy tắc an toàn sa hình: Không vượt tại ngã tư hoặc đè vạch liền vàng; gặp xe đang lùi hoặc xe container đang rẽ phải thì giảm tốc nhường đường.",
     "tipType": "pattern"
   },
   {

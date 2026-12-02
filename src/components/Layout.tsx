@@ -139,7 +139,7 @@ export default function Layout() {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 max-w-4xl w-full mx-auto px-3 sm:px-5 pt-4 sm:pt-6 pb-24 md:pb-10">
+      <main className="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-5 pt-4 sm:pt-6 pb-24 md:pb-10">
         <Outlet />
       </main>
 

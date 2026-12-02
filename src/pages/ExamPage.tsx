@@ -5,7 +5,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Clock,
-  Grid,
   Play,
   RotateCcw,
   Shuffle,
@@ -45,7 +44,6 @@ export default function ExamPage() {
   const [questions, setQuestions] = useState<Question[]>([]);
   const [tipsMap, setTipsMap] = useState<Map<number, QuestionTip>>(new Map());
   const [loading, setLoading] = useState(true);
-  const [showGrid, setShowGrid] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
   const [reviewResult, setReviewResult] = useState<ExamResult | null>(null);
   const [reviewFilter, setReviewFilter] = useState<'all' | 'wrong' | 'correct'>('all');
@@ -111,7 +109,6 @@ export default function ExamPage() {
 
     finishExam(result);
     setConfirmSubmit(false);
-    setShowGrid(false);
     setReviewFilter('all');
     setReviewResult(result);
   }, [activeExam, finishExam, questionById, questions.length, recordAnswer]);
@@ -272,39 +269,28 @@ export default function ExamPage() {
     };
 
     return (
-      <div className="space-y-4">
-        {/* Exam Top Bar */}
-        <div className="sticky top-14 sm:top-16 z-20 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 shadow-xs space-y-2">
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2">
-              <span
-                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-extrabold ${
-                  isLowTime
-                    ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300 animate-pulse'
-                    : 'bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100'
-                }`}
-              >
-                <Clock className="w-4 h-4" />
-                {formatTime(activeExam.remainingSeconds)}
-              </span>
-              <span className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300">
-                {answeredCount}/30 câu
-              </span>
-            </div>
+      <div className="grid grid-cols-1 md:grid-cols-[1fr_270px] lg:grid-cols-[1fr_310px] gap-4 items-start">
+        {/* Left Column: Timer, Question & Prev/Next */}
+        <div className="space-y-4 min-w-0">
+          {/* Exam Top Bar */}
+          <div className="sticky top-14 sm:top-16 z-20 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 shadow-xs space-y-2">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <span
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-extrabold ${
+                    isLowTime
+                      ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300 animate-pulse'
+                      : 'bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100'
+                  }`}
+                >
+                  <Clock className="w-4 h-4" />
+                  {formatTime(activeExam.remainingSeconds)}
+                </span>
+                <span className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300">
+                  {answeredCount}/30 câu
+                </span>
+              </div>
 
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={() => setShowGrid((v) => !v)}
-                className={`h-9 px-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-colors ${
-                  showGrid
-                    ? 'bg-blue-600 text-white border-blue-600'
-                    : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700'
-                }`}
-              >
-                <Grid className="w-4 h-4" />
-                <span>Bảng câu</span>
-              </button>
               <button
                 type="button"
                 onClick={() => setConfirmSubmit(true)}
@@ -313,98 +299,96 @@ export default function ExamPage() {
                 Nộp bài
               </button>
             </div>
+
+            <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+              <div
+                className="h-full rounded-full bg-emerald-500 transition-all duration-300"
+                style={{ width: `${pct}%` }}
+              />
+            </div>
           </div>
 
-          <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-            <div
-              className="h-full rounded-full bg-emerald-500 transition-all duration-300"
-              style={{ width: `${pct}%` }}
+          {curQ && (
+            <QuestionCard
+              question={curQ}
+              displayIndex={activeExam.currentIndex + 1}
+              selectedAnswers={activeExam.userAnswers[curQ.id] || []}
+              onSelect={selectOption}
+              isFlagged={activeExam.flaggedIds.includes(curQ.id)}
+              onToggleFlag={toggleFlag}
+              allowTip={false}
             />
+          )}
+
+          <div className="flex items-center justify-between gap-3 pt-1">
+            <button
+              type="button"
+              disabled={activeExam.currentIndex === 0}
+              onClick={() => updateActiveExam({ currentIndex: activeExam.currentIndex - 1 })}
+              className="flex-1 h-12 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40 active:scale-[0.99]"
+            >
+              <ChevronLeft className="w-5 h-5" />
+              <span>Câu trước</span>
+            </button>
+
+            <button
+              type="button"
+              disabled={activeExam.currentIndex === activeExam.questionIds.length - 1}
+              onClick={() => updateActiveExam({ currentIndex: activeExam.currentIndex + 1 })}
+              className="flex-1 h-12 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40 active:scale-[0.99] shadow-sm"
+            >
+              <span>Câu tiếp theo</span>
+              <ChevronRight className="w-5 h-5" />
+            </button>
           </div>
         </div>
 
-        {/* Question Grid Drawer */}
-        {showGrid && (
-          <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 space-y-3">
-            <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
-              <span>Chọn nhanh câu hỏi</span>
-              <div className="flex items-center gap-3">
-                <span className="flex items-center gap-1">
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" /> Đã làm
-                </span>
-                <span className="flex items-center gap-1">
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block" /> Xem lại
-                </span>
-              </div>
-            </div>
-            <div className="grid grid-cols-6 sm:grid-cols-10 gap-2">
-              {activeExam.questionIds.map((qId, idx) => {
-                const isCurrent = idx === activeExam.currentIndex;
-                const isAnswered = (activeExam.userAnswers[qId] || []).length > 0;
-                const isFlagged = activeExam.flaggedIds.includes(qId);
-
-                let cls =
-                  'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-transparent';
-                if (isFlagged) {
-                  cls = 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 border-amber-400';
-                } else if (isAnswered) {
-                  cls = 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border-emerald-400';
-                }
-                if (isCurrent) {
-                  cls += ' ring-2 ring-blue-600';
-                }
-
-                return (
-                  <button
-                    key={qId}
-                    type="button"
-                    onClick={() => {
-                      updateActiveExam({ currentIndex: idx });
-                      setShowGrid(false);
-                    }}
-                    className={`h-10 rounded-xl border text-sm font-bold transition-all ${cls}`}
-                  >
-                    {idx + 1}
-                  </button>
-                );
-              })}
+        {/* Right Column: Always-visible 30-Question Grid */}
+        <aside className="md:sticky md:top-20 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-4 shadow-xs space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-xs font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-200">
+              Bảng câu hỏi (30)
+            </h2>
+            <div className="flex items-center gap-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span className="flex items-center gap-1">
+                <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block" /> Đã làm
+              </span>
+              <span className="flex items-center gap-1">
+                <span className="w-2 h-2 rounded-full bg-amber-500 inline-block" /> Xem lại
+              </span>
             </div>
           </div>
-        )}
 
-        {curQ && (
-          <QuestionCard
-            question={curQ}
-            displayIndex={activeExam.currentIndex + 1}
-            selectedAnswers={activeExam.userAnswers[curQ.id] || []}
-            onSelect={selectOption}
-            isFlagged={activeExam.flaggedIds.includes(curQ.id)}
-            onToggleFlag={toggleFlag}
-            allowTip={false}
-          />
-        )}
+          <div className="grid grid-cols-6 md:grid-cols-5 gap-1.5 p-1 -m-1">
+            {activeExam.questionIds.map((qId, idx) => {
+              const isCurrent = idx === activeExam.currentIndex;
+              const isAnswered = (activeExam.userAnswers[qId] || []).length > 0;
+              const isFlagged = activeExam.flaggedIds.includes(qId);
 
-        <div className="flex items-center justify-between gap-3 pt-1">
-          <button
-            type="button"
-            disabled={activeExam.currentIndex === 0}
-            onClick={() => updateActiveExam({ currentIndex: activeExam.currentIndex - 1 })}
-            className="flex-1 h-12 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40 active:scale-[0.99]"
-          >
-            <ChevronLeft className="w-5 h-5" />
-            <span>Câu trước</span>
-          </button>
+              let cls =
+                'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-transparent';
+              if (isFlagged) {
+                cls = 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 border-amber-400';
+              } else if (isAnswered) {
+                cls = 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border-emerald-400';
+              }
+              if (isCurrent) {
+                cls += ' ring-2 ring-blue-600';
+              }
 
-          <button
-            type="button"
-            disabled={activeExam.currentIndex === activeExam.questionIds.length - 1}
-            onClick={() => updateActiveExam({ currentIndex: activeExam.currentIndex + 1 })}
-            className="flex-1 h-12 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm flex items-center justify-center gap-1 disabled:opacity-40 active:scale-[0.99] shadow-sm"
-          >
-            <span>Câu tiếp theo</span>
-            <ChevronRight className="w-5 h-5" />
-          </button>
-        </div>
+              return (
+                <button
+                  key={qId}
+                  type="button"
+                  onClick={() => updateActiveExam({ currentIndex: idx })}
+                  className={`h-10 rounded-xl border text-xs sm:text-sm font-bold transition-all ${cls}`}
+                >
+                  {idx + 1}
+                </button>
+              );
+            })}
+          </div>
+        </aside>
 
         {confirmSubmit && (
           <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
